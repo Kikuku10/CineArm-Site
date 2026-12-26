@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>连接和运行故障 · CineArm</title>
+<meta name="description" content="处理连接失败、无法运行、报警和停止待核验。">
+<meta property="og:title" content="连接和运行故障 · CineArm">
+<meta property="og:description" content="处理连接失败、无法运行、报警和停止待核验。">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" href="../app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css?v=57">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/docs/trouble.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/docs/trouble.html">
+</head>
+<body class="page-article">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">
+      <img class="mark" src="../app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="主导航">
+      <a class="hide-sm" href="../features.html" aria-current="page">软件教程</a>
+      <a class="hide-sm" href="../robots.html">支持机型</a>
+      <a class="hide-sm" href="../devices.html">相机与跟焦</a>
+      <a class="hide-sm" href="../basics.html">机械臂基础</a>
+      <a class="hide-sm" href="../guide.html">选购指南</a>
+      <a class="hide-sm" href="../plans.html">软件价格</a>
+      <a class="hide-sm" href="../faq.html">常见问题</a>
+    </nav>
+    <nav class="utilities" aria-label="语言与下载">
+      <a class="cta" href="../sitemap.html">全站目录</a>
+      <a class="lang" href="../en/docs/trouble.html" hreflang="en">EN</a>
+      <a class="download-link" href="../index.html#download">下载</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="../features.html" aria-current="page">软件教程</a>
+        <a href="../robots.html">支持机型</a>
+        <a href="../devices.html">相机与跟焦</a>
+        <a href="../basics.html">机械臂基础</a>
+        <a href="../guide.html">选购指南</a>
+        <a href="../plans.html">软件价格</a>
+        <a href="../faq.html">常见问题</a>
+        <a href="../shortcuts.html">快捷键表</a>
+        <a href="../sitemap.html">全站目录</a>
+        <a href="../thanks.html">鸣谢</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<div class="docs">
+      <aside class="docs-nav">
+        <details class="docs-toc" open>
+          <summary><span>目录</span><b>全部教程</b></summary>
+          <p class="docs-nav__label">全部教程</p>
+          <ol>
+        <li><a href="workspace.html"><span class="num">01</span>虚拟机械臂入门</a></li>
+        <li><a href="project.html"><span class="num">02</span>项目与场景</a></li>
+        <li><a href="gallery.html"><span class="num">03</span>存点与复用</a></li>
+        <li><a href="timeline.html"><span class="num">04</span>时间线</a></li>
+        <li><a href="edit.html"><span class="num">05</span>记录和修改机位</a></li>
+        <li><a href="path.html"><span class="num">06</span>七种运动路径</a></li>
+        <li><a href="speed.html"><span class="num">07</span>速度曲线与自动时间</a></li>
+        <li><a href="target.html"><span class="num">08</span>目标与镜头朝向</a></li>
+        <li><a href="node.html"><span class="num">09</span>节点编排</a></li>
+        <li><a href="manual.html"><span class="num">10</span>自由运动</a></li>
+        <li><a href="load.html"><span class="num">11</span>负载与相机安装</a></li>
+        <li><a href="focus.html"><span class="num">12</span>跟焦与虚拟拉焦</a></li>
+        <li><a href="output.html"><span class="num">13</span>自定义控制轨</a></li>
+        <li><a href="monitor.html"><span class="num">14</span>监看与虚拟布景</a></li>
+        <li><a href="audio.html"><span class="num">15</span>音频与节拍</a></li>
+        <li><a href="send.html"><span class="num">16</span>实机执行</a></li>
+        <li><a href="shortcuts.html"><span class="num">17</span>快捷键与末端按键</a></li>
+        <li><a href="settings.html"><span class="num">18</span>偏好设置</a></li>
+        <li><a href="trouble.html" aria-current="page"><span class="num">19</span>连接和运行故障</a></li>
+        <li><a href="glossary.html"><span class="num">20</span>软件术语</a></li>
+          </ol>
+        </details>
+      </aside>
+  <main class="docs-main">
+    <p class="crumb"><a href="../features.html">软件教程</a> / <a href="../features.html#send">运行和设置</a></p>
+    <h1>连接和运行故障</h1>
+    <figure class="shot">
+      <a href="../assets/img/editor/trouble-zh.webp"><img src="../assets/img/editor/trouble-zh.webp" width="2160" height="1350" alt="运行提示显示虚拟预览的检查结果"></a>
+    </figure>
+    <dl class="instructions">
+      <div><dt>连不上</dt><dd>核对项目机型、控制柜地址和网络接口。反馈中断时，屏幕上的位置可能已经过时。</dd></div>
+      <div><dt>无法运行</dt><dd>打开「运行提示」，看是哪一步没通过。检查轨迹规划、播放范围、设备接管和控制状态。超出免费额度时查看账号授权。</dd></div>
+      <div><dt>V3 清警后仍不能动</dt><dd>查看运动队列状态。清除报警后，可能还需要恢复队列。恢复控制不会自动继续上一个动作。</dd></div>
+      <div><dt>停止待核验</dt><dd>软件还没确认设备停稳。不要重复发送动作。关窗口或断网都不能代替现场急停。</dd></div>
+    </dl>
+    <section class="feedback" id="feedback">
+      <h2>反馈问题</h2>
+      <p>写清软件版本、系统、机型、连接方式、操作步骤和报错原文。在「运行提示」里复制或导出诊断。</p>
+      <p>可以在用户微信群里问，也可以提交到 <a href="https://github.com/Kikuku10/CineArm-Releases/issues">GitHub Issues</a>。发日志、项目或录屏前先去掉账号、密钥和客户素材。</p>
+    </section>
+    <nav class="pager"><a href="settings.html">← 偏好设置</a><a href="glossary.html">软件术语 →</a></nav>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="../index.html">首页</a>
+      <a href="../features.html">软件教程</a>
+      <a href="../shortcuts.html">快捷键表</a>
+      <a href="../docs/trouble.html">连接和运行故障</a>
+      <a href="../thanks.html">鸣谢</a>
+      <a href="../disclaimer.html">免责声明</a>
+      <a href="../sitemap.html">全站目录</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="../assets/layout.js?v=2"></script>
+</body>
+</html>

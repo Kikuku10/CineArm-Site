@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>机械臂基础 · CineArm</title>
+<meta name="description" content="机械臂、控制柜、示教器和运镜软件分别做什么。">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:title" content="机械臂基础 · CineArm">
+<meta property="og:description" content="机械臂、控制柜、示教器和运镜软件分别做什么。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cinearm.top/basics.html">
+<meta property="og:image" content="https://cinearm.top/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/basics.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/basics.html">
+<link rel="stylesheet" href="assets/site.css?v=57">
+</head>
+<body class="page-basics">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img class="mark" src="app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="主导航">
+      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="robots.html">支持机型</a>
+      <a class="hide-sm" href="devices.html">相机与跟焦</a>
+      <a class="hide-sm" href="basics.html" aria-current="page">机械臂基础</a>
+      <a class="hide-sm" href="guide.html">选购指南</a>
+      <a class="hide-sm" href="plans.html">软件价格</a>
+      <a class="hide-sm" href="faq.html">常见问题</a>
+    </nav>
+    <nav class="utilities" aria-label="语言与下载">
+      <a class="cta" href="sitemap.html">全站目录</a>
+      <a class="lang" href="en/basics.html" hreflang="en">EN</a>
+      <a class="download-link" href="index.html#download">下载</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="features.html">软件教程</a>
+        <a href="robots.html">支持机型</a>
+        <a href="devices.html">相机与跟焦</a>
+        <a href="basics.html" aria-current="page">机械臂基础</a>
+        <a href="guide.html">选购指南</a>
+        <a href="plans.html">软件价格</a>
+        <a href="faq.html">常见问题</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="sitemap.html">全站目录</a>
+        <a href="thanks.html">鸣谢</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>机械臂基础</h1>
+    <p class="lede">电脑或 iPad 把轨迹发给控制柜，控制柜驱动机械臂。相机固定在机械臂末端。</p>
+    <details class="section-list" open><summary>本页目录</summary><nav class="toc"><a href="#parts">硬件组成</a><a href="#cabinet">控制柜</a><a href="#pendant">示教器</a><a href="#host">CineArm</a><a href="#connect">连接</a><a href="#antishake">平滑与防抖</a><a href="#words">硬件术语</a></nav></details>
+  </div>
+</div>
+
+<section id="parts">
+  <div class="wrap">
+    <h2 class="h2">一套设备有哪些部件</h2>
+    <dl class="instructions">
+      <div><dt>机械臂本体</dt><dd>六个关节带着末端移动。选型时看负载、工作半径和关节行程。</dd></div>
+      <div><dt>控制柜和电源</dt><dd>控制柜接收指令、控制电机并返回状态。电源、线缆和接口要与设备匹配。</dd></div>
+      <div><dt>底座和转接板</dt><dd>底座固定机械臂，转接板把相机快装座接到末端法兰。</dd></div>
+    </dl>
+    <nav class="related"><a href="robots.html#specs">机型参数</a><a href="guide.html#adapter">转接板图纸</a></nav>
+  </div>
+</section>
+
+<section id="cabinet">
+  <div class="wrap">
+    <h2 class="h2">怎么确认控制柜型号</h2>
+    <p>看控制柜铭牌和官方软件的系统信息页。同一款机械臂可能配不同控制柜。购买前核对接口、电源、固件和安全配置。</p>
+    <div class="table-wrap stacked" style="margin-top:26px">
+      <table role="table">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">柜型</th><th role="columnheader" scope="col">形态</th><th role="columnheader" scope="col">体积 / 重量</th><th role="columnheader" scope="col">常见于</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td class="model" role="cell">CC262</td><td role="cell"><span class="cell-label" aria-hidden="true">形态</span>一体式</td><td role="cell"><span class="cell-label" aria-hidden="true">体积 / 重量</span>整柜，体积较大</td><td role="cell"><span class="cell-label" aria-hidden="true">常见于</span>CR 系列</td></tr>
+          <tr role="row"><td class="model" role="cell">CC263</td><td role="cell"><span class="cell-label" aria-hidden="true">形态</span>视配置而定</td><td role="cell"><span class="cell-label" aria-hidden="true">体积 / 重量</span>—</td><td role="cell"><span class="cell-label" aria-hidden="true">常见于</span>CR 系列</td></tr>
+          <tr role="row"><td class="model" role="cell">CCBOX</td><td role="cell"><span class="cell-label" aria-hidden="true">形态</span>分体式</td><td role="cell"><span class="cell-label" aria-hidden="true">体积 / 重量</span>盒子 + 外置电源</td><td role="cell"><span class="cell-label" aria-hidden="true">常见于</span>CR 系列</td></tr>
+          <tr role="row"><td class="model" role="cell">SimBox</td><td role="cell"><span class="cell-label" aria-hidden="true">形态</span>分体式</td><td role="cell"><span class="cell-label" aria-hidden="true">体积 / 重量</span>193 × 122 × 35 mm · 约 0.8 kg</td><td role="cell"><span class="cell-label" aria-hidden="true">常见于</span>Nova 2 / Nova 5</td></tr>
+          <tr role="row"><td class="model" role="cell">DSC</td><td role="cell"><span class="cell-label" aria-hidden="true">形态</span>分体式小柜</td><td role="cell"><span class="cell-label" aria-hidden="true">体积 / 重量</span>220 × 150 × 45 mm · 约 1.2 kg</td><td role="cell"><span class="cell-label" aria-hidden="true">常见于</span>Nova 系列</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="pendant">
+  <div class="wrap">
+    <h2 class="h2">示教器和原厂软件</h2>
+    <p>示教器用来手动控制机械臂、记录位置和查看状态。电脑上可以用 DobotStudio Pro 查看设备配置、报警和日志。具体功能取决于控制柜及固件。</p>
+  </div>
+</section>
+
+<section id="host">
+  <div class="wrap">
+    <h2 class="h2">CineArm 控制什么</h2>
+    <p>在 CineArm 里排机位、调速度曲线、设镜头朝向和跟焦时间。控制柜负责执行运动。CineArm 不能替代设备的安全保护。</p>
+    <nav class="related"><a href="docs/workspace.html">虚拟机械臂入门</a><a href="devices.html">相机与跟焦</a></nav>
+  </div>
+</section>
+
+<section id="connect">
+  <div class="wrap">
+    <h2 class="h2">电脑怎么连机械臂</h2>
+    <p>电脑通过网络连接控制柜。先确认控制柜的 IP 地址和协议版本，再核对电脑网卡和项目机型。无线连接要看控制柜的网络配置。</p>
+    <nav class="related"><a href="docs/trouble.html">连接和运行故障</a></nav>
+  </div>
+</section>
+
+<section id="antishake">
+  <div class="wrap">
+    <h2 class="h2">路径平滑和画面防抖</h2>
+    <dl class="instructions">
+      <div><dt>路径和速度</dt><dd>平滑设置改变过弯的路线。速度曲线决定何时加速、减速和停下。</dd></div>
+      <div><dt>机械振动</dt><dd>底座、相机固定方式、负载和关节状态都会影响画面。控制柜支持哪些抑振功能要查对应型号的资料。</dd></div>
+      <div><dt>相机防抖</dt><dd>机身、镜头或电子防抖会影响最终画面。比较同一镜头开关防抖后的素材，再选适合的设置。</dd></div>
+    </dl>
+    <nav class="related"><a href="docs/speed.html">速度曲线与自动时间</a></nav>
+  </div>
+</section>
+
+<section id="words">
+  <div class="wrap">
+    <h2 class="h2">硬件术语</h2>
+    <dl class="instructions">
+      <div><dt>负载</dt><dd>末端携带的总重量，包括相机、镜头、转接板和附件。</dd></div>
+      <div><dt>工作半径</dt><dd>机械臂从基座向外伸展的范围。具体机位还受姿态和关节限位影响。</dd></div>
+      <div><dt>J1–J6</dt><dd>六个关节的编号，从底座到末端依次排列。</dd></div>
+      <div><dt>TCP</dt><dd>工具中心点，用于描述末端工具的位置和朝向。</dd></div>
+      <div><dt>抱闸与减速机</dt><dd>抱闸用于保持关节位置。减速机降低转速、增加扭矩。</dd></div>
+      <div><dt>V3 和 V4</dt><dd>两种控制协议。按实际机型和控制柜选用。</dd></div>
+      <div><dt>重复定位精度</dt><dd>机械臂反复回到同一机位时的位置偏差。</dd></div>
+    </dl>
+    <nav class="related"><a href="https://wiki.dobotoa.cn/">越疆知识库</a><a href="docs/glossary.html">软件术语</a></nav>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="features.html">软件教程</a>
+      <a href="shortcuts.html">快捷键表</a>
+      <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="thanks.html">鸣谢</a>
+      <a href="disclaimer.html">免责声明</a>
+      <a href="sitemap.html">全站目录</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="assets/layout.js?v=2"></script>
+</body>
+</html>

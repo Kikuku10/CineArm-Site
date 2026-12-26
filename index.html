@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CineArm · 摄影机械臂运镜软件</title>
+<meta name="description" content="用时间线控制越疆机械臂。机位、速度和焦点都能按帧调整。没有机械臂也能在电脑或 iPad 上预演。">
+<meta property="og:title" content="CineArm · 摄影机械臂运镜软件">
+<meta property="og:description" content="用时间线控制越疆机械臂。机位、速度和焦点都能按帧调整。没有机械臂也能在电脑或 iPad 上预演。">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:image" content="https://cinearm.top/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cinearm.top/">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="app-icon.svg">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/">
+<link rel="alternate" hreflang="x-default" href="https://cinearm.top/">
+<link rel="stylesheet" href="assets/site.css?v=57">
+</head>
+<body class="page-index">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img class="mark" src="app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="主导航">
+      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="robots.html">支持机型</a>
+      <a class="hide-sm" href="devices.html">相机与跟焦</a>
+      <a class="hide-sm" href="basics.html">机械臂基础</a>
+      <a class="hide-sm" href="guide.html">选购指南</a>
+      <a class="hide-sm" href="plans.html">软件价格</a>
+      <a class="hide-sm" href="faq.html">常见问题</a>
+    </nav>
+    <nav class="utilities" aria-label="语言与下载">
+      <a class="cta" href="sitemap.html">全站目录</a>
+      <a class="lang" href="en/index.html" hreflang="en">EN</a>
+      <a class="download-link" href="#download">下载</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="features.html">软件教程</a>
+        <a href="robots.html">支持机型</a>
+        <a href="devices.html">相机与跟焦</a>
+        <a href="basics.html">机械臂基础</a>
+        <a href="guide.html">选购指南</a>
+        <a href="plans.html">软件价格</a>
+        <a href="faq.html">常见问题</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="sitemap.html">全站目录</a>
+        <a href="thanks.html">鸣谢</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div class="intro">
+      <h1>CineArm</h1>
+      <p class="tagline">摄影机械臂运镜软件</p>
+    </div>
+    <div class="film" id="film">
+      <video controls autoplay muted loop playsinline poster="assets/demo/film.webp" src="assets/demo/film-zh.mp4?v=2" aria-label="CineArm 宣传片"></video>
+      <button class="play-film" type="button" hidden aria-label="播放宣传片"><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4a1 1 0 0 1 1.5-.9l13 8a1 1 0 0 1 0 1.8l-13 8A1 1 0 0 1 6 20Z"/></svg> 01:42</span></button>
+      <button class="film-sound" type="button" hidden data-unmute="开启声音" data-mute="静音">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9h4l5-4v14l-5-4H3z"/>
+          <path class="off" d="m16 10 5 5m0-5-5 5"/>
+          <path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/>
+        </svg>
+        <span></span>
+      </button>
+    </div>
+    <div class="intro-copy">
+      <p class="lede">用时间线控制越疆机械臂。机位、速度和焦点都能按帧调整。没有机械臂也能在电脑或 iPad 上预演。</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#download"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>免费下载</a>
+        <a class="btn btn-ghost" href="#workflow">新手教程<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="compat">macOS <span>·</span> Windows <span>·</span> iPad</div>
+    </div>
+    <dialog aria-label="工作台截图"><button aria-label="关闭"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button><img alt=""></dialog>
+  </div>
+</div>
+
+<section id="workflow">
+  <div class="wrap">
+    <div class="section-head"><h2 class="h2">第一次用 CineArm</h2><a href="features.html">全部教程<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    <div class="workspace-row">
+      <div class="showcase">
+        <a class="screen" href="assets/img/editor/workspace-zh.webp" aria-label="放大工作台截图">
+          <img width="2160" height="1350" loading="lazy" src="assets/img/editor/workspace-zh.webp" alt="相机环拍">
+        </a>
+        <nav class="switcher" aria-label="切换工作台截图">
+          <a href="assets/img/editor/workspace-zh.webp" data-shot="相机环拍" aria-current="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3zM3 14h18M14 4v10"/></svg>工作台</a>
+          <a href="assets/img/editor/path-zh.webp" data-shot="八字曲线路径" aria-current="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17C8 3 15 22 19 7M7 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0M21 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>轨迹</a>
+          <a href="assets/img/editor/target-zh.webp" data-shot="棋盘目标跟踪" aria-current="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg>目标</a>
+          <a href="assets/img/editor/audio-zh.webp" data-shot="键盘与音频节拍" aria-current="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>音频</a>
+          <button type="button" hidden aria-label="查看大图"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+        </nav>
+      </div>
+<div class="topic-list" id="flow">
+      <a href="docs/workspace.html">
+        <span class="number">01</span>
+        <div><b>虚拟机械臂入门</b><span>不接设备，先做一个从 A 到 B 的镜头。</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a href="docs/edit.html">
+        <span class="number">02</span>
+        <div><b>记录和修改机位</b><span>记录关键帧，在已有路径上补点，或整体移动机位。</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a href="docs/timeline.html">
+        <span class="number">03</span>
+        <div><b>时间线</b><span>分别安排机位、转向和跟焦的时间。</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a href="docs/path.html">
+        <span class="number">04</span>
+        <div><b>七种运动路径</b><span>直推、绕拍、过弯或经过指定位置。</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a href="docs/send.html">
+        <span class="number">05</span>
+        <div><b>实机执行</b><span>检查播放范围、起点和轨迹发送方式。</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features">
+  <div class="wrap">
+    <h2 class="h2">运镜示例</h2>
+    <div class="examples">
+      <article>
+        <video controls playsinline muted preload="metadata" poster="assets/demo/path.webp" src="assets/demo/path.mp4" aria-label="多点曲线"></video>
+        <h3><a href="docs/path.html">多点曲线<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h3>
+        <p>用五个机位拍出八字路线。</p>
+      </article>
+      <article>
+        <video controls playsinline muted preload="metadata" poster="assets/demo/orbit.webp" src="assets/demo/orbit.mp4" aria-label="目标环绕"></video>
+        <h3><a href="docs/target.html">目标环绕<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h3>
+        <p>绕棋盘移动时，镜头始终对准白马。</p>
+      </article>
+      <article>
+        <video controls playsinline muted preload="metadata" poster="assets/demo/focus.webp" src="assets/demo/focus.mp4" aria-label="虚拟拉焦"></video>
+        <h3><a href="docs/focus.html">虚拟拉焦<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h3>
+        <p>机位不动，焦点从前面的白瓶移到后面的红瓶。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <h2 class="h2">设备兼容与选购</h2>
+    <div class="resources">
+      <a id="robots" href="robots.html"><b>支持机型<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></b><span>Nova5 · CR5 · CR10 · CR10A / CR10V</span></a>
+      <a href="devices.html"><b>相机与跟焦<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></b><span>Air4、Sony 相机和采集卡</span></a>
+      <a id="guide-entry" href="guide.html"><b>选购指南<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></b><span>硬件预算、二手验机和转接板图纸</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2 class="h2">下载 CineArm</h2>
+    <div id="plans">安装后就能用免费版。 <a href="plans.html">对比免费版和 Studio →</a></div>
+    <div class="actions"><a class="btn btn-primary" href="https://github.com/Kikuku10/CineArm-Releases/releases">在 GitHub 下载安装包<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    <div class="dl-grid">
+      <div class="dl">
+        <h3>macOS</h3>
+        <div class="name">Apple Silicon · macOS 14+</div>
+        <div class="meta">开发签名，未经 Apple 公证</div>
+      </div>
+      <div class="dl">
+        <h3>Windows</h3>
+        <div class="name">Windows 10 / 11 · x64</div>
+        <div class="meta">含离线 WebView2，安装包未签名</div>
+      </div>
+      <div class="dl">
+        <h3>iPad</h3>
+        <div class="name">iPadOS 15+ · IPA</div>
+        <div class="meta">需自行重新签名后侧载</div>
+      </div>
+    </div>
+    <p class="note" id="quick-faq"><a href="faq.html">常见问题</a> <a href="docs/workspace.html">虚拟机械臂入门</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="features.html">软件教程</a>
+      <a href="shortcuts.html">快捷键表</a>
+      <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="thanks.html">鸣谢</a>
+      <a href="disclaimer.html">免责声明</a>
+      <a href="sitemap.html">全站目录</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+<script src="assets/home.js?v=6" defer></script>
+<script src="assets/layout.js?v=2"></script>
+</body>
+</html>

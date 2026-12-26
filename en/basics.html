@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hardware basics · CineArm</title>
+<meta name="description" content="The arm, controller, pendant and camera motion software explained.">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:title" content="Hardware basics · CineArm">
+<meta property="og:description" content="The arm, controller, pendant and camera motion software explained.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cinearm.top/en/basics.html">
+<meta property="og:image" content="https://cinearm.top/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../app-icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/basics.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/basics.html">
+<link rel="stylesheet" href="../assets/site.css?v=57">
+</head>
+<body class="page-basics">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img class="mark" src="../app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a class="hide-sm" href="features.html">Tutorials</a>
+      <a class="hide-sm" href="robots.html">Arms</a>
+      <a class="hide-sm" href="devices.html">Cameras &amp; focus</a>
+      <a class="hide-sm" href="basics.html" aria-current="page">Hardware basics</a>
+      <a class="hide-sm" href="guide.html">Buying guide</a>
+      <a class="hide-sm" href="plans.html">Pricing</a>
+      <a class="hide-sm" href="faq.html">FAQ</a>
+    </nav>
+    <nav class="utilities" aria-label="Language and downloads">
+      <a class="cta" href="sitemap.html">Site map</a>
+      <a class="lang" href="../basics.html" hreflang="zh-CN">中文</a>
+      <a class="download-link" href="index.html#download">Download</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="Menu" title="Menu"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="features.html">Tutorials</a>
+        <a href="robots.html">Arms</a>
+        <a href="devices.html">Cameras &amp; focus</a>
+        <a href="basics.html" aria-current="page">Hardware basics</a>
+        <a href="guide.html">Buying guide</a>
+        <a href="plans.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="shortcuts.html">Keyboard shortcuts</a>
+        <a href="sitemap.html">Site map</a>
+        <a href="thanks.html">Thanks</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Hardware basics</h1>
+    <p class="lede">The computer or iPad sends a path to the controller. The controller drives the arm carrying the camera.</p>
+    <details class="section-list" open><summary>On this page</summary><nav class="toc"><a href="#parts">Parts</a><a href="#cabinet">Controllers</a><a href="#pendant">Pendants</a><a href="#host">CineArm</a><a href="#connect">Connection</a><a href="#antishake">Stabilization</a><a href="#words">Glossary</a></nav></details>
+  </div>
+</div>
+
+<section id="parts">
+  <div class="wrap">
+    <h2 class="h2">Parts of a camera rig</h2>
+    <dl class="instructions">
+      <div><dt>Arm</dt><dd>Six joints move the tool flange. Check payload, reach and joint limits.</dd></div>
+      <div><dt>Controller and power</dt><dd>The controller accepts commands, drives the motors and reports status. Check that the power supply, cables and ports match.</dd></div>
+      <div><dt>Base and adapter</dt><dd>The base anchors the arm. The adapter connects the quick release to the tool flange.</dd></div>
+    </dl>
+    <nav class="related"><a href="robots.html#specs">Arm specifications</a><a href="guide.html#adapter">Adapter drawing</a></nav>
+  </div>
+</section>
+
+<section id="cabinet">
+  <div class="wrap">
+    <h2 class="h2">Identify the controller</h2>
+    <p>Compare the controller label with the system information screen. The same arm may ship with different controllers. Check ports, power, firmware and safety configuration.</p>
+    <div class="table-wrap stacked" style="margin-top:26px">
+      <table role="table">
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Model</th><th role="columnheader" scope="col">Shape</th><th role="columnheader" scope="col">Size / weight</th><th role="columnheader" scope="col">Typical use</th></tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td class="model" role="cell">CC262</td><td role="cell"><span class="cell-label" aria-hidden="true">Shape</span>All-in-one</td><td role="cell"><span class="cell-label" aria-hidden="true">Size / weight</span>Full cabinet, larger</td><td role="cell"><span class="cell-label" aria-hidden="true">Typical use</span>CR series</td></tr>
+          <tr role="row"><td class="model" role="cell">CC263</td><td role="cell"><span class="cell-label" aria-hidden="true">Shape</span>Depends on build</td><td role="cell"><span class="cell-label" aria-hidden="true">Size / weight</span>—</td><td role="cell"><span class="cell-label" aria-hidden="true">Typical use</span>CR series</td></tr>
+          <tr role="row"><td class="model" role="cell">CCBOX</td><td role="cell"><span class="cell-label" aria-hidden="true">Shape</span>Split</td><td role="cell"><span class="cell-label" aria-hidden="true">Size / weight</span>Box + external PSU</td><td role="cell"><span class="cell-label" aria-hidden="true">Typical use</span>CR series</td></tr>
+          <tr role="row"><td class="model" role="cell">SimBox</td><td role="cell"><span class="cell-label" aria-hidden="true">Shape</span>Split</td><td role="cell"><span class="cell-label" aria-hidden="true">Size / weight</span>193 × 122 × 35 mm · about 0.8 kg</td><td role="cell"><span class="cell-label" aria-hidden="true">Typical use</span>Nova 2 / Nova 5</td></tr>
+          <tr role="row"><td class="model" role="cell">DSC</td><td role="cell"><span class="cell-label" aria-hidden="true">Shape</span>Split, small cabinet</td><td role="cell"><span class="cell-label" aria-hidden="true">Size / weight</span>220 × 150 × 45 mm · about 1.2 kg</td><td role="cell"><span class="cell-label" aria-hidden="true">Typical use</span>Nova series</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="pendant">
+  <div class="wrap">
+    <h2 class="h2">Pendant and manufacturer software</h2>
+    <p>Use the pendant to move the arm, record poses and check status. DobotStudio Pro shows configuration, alarms and logs on a computer. Available controls depend on the controller and firmware.</p>
+  </div>
+</section>
+
+<section id="host">
+  <div class="wrap">
+    <h2 class="h2">What CineArm controls</h2>
+    <p>Use CineArm to arrange poses, adjust speed curves and time camera aim and focus. The controller executes motion. CineArm cannot replace the robot’s safeguards.</p>
+    <nav class="related"><a href="docs/workspace.html">Your first virtual shot</a><a href="devices.html">Cameras &amp; focus</a></nav>
+  </div>
+</section>
+
+<section id="connect">
+  <div class="wrap">
+    <h2 class="h2">Connect a computer</h2>
+    <p>The computer connects to the controller over a network. Check the controller IP address and protocol, the network interface and the project model. Wireless support depends on the controller setup.</p>
+    <nav class="related"><a href="docs/trouble.html">Troubleshooting</a></nav>
+  </div>
+</section>
+
+<section id="antishake">
+  <div class="wrap">
+    <h2 class="h2">Smoothing and stabilization</h2>
+    <dl class="instructions">
+      <div><dt>Motion planning</dt><dd>Smoothing changes the route through a corner. Speed curves determine when the camera accelerates, decelerates and stops.</dd></div>
+      <div><dt>Mechanical vibration</dt><dd>Check the base, mount, load and joint condition. Consult the controller specifications for vibration suppression features.</dd></div>
+      <div><dt>Camera stabilization</dt><dd>Compare the same shot with and without in-body, lens or electronic stabilization before choosing a setting.</dd></div>
+    </dl>
+    <nav class="related"><a href="docs/speed.html">Speed curves and timing</a></nav>
+  </div>
+</section>
+
+<section id="words">
+  <div class="wrap">
+    <h2 class="h2">Hardware terms</h2>
+    <dl class="instructions">
+      <div><dt>Payload</dt><dd>The total mass carried at the flange, including the camera, lens, plates and accessories.</dd></div>
+      <div><dt>Reach</dt><dd>How far the arm can extend from its base. Orientation and joint limits also affect each pose.</dd></div>
+      <div><dt>J1–J6</dt><dd>The six joints, numbered from base to flange.</dd></div>
+      <div><dt>TCP</dt><dd>The tool centre point used to describe tool position and orientation.</dd></div>
+      <div><dt>Brake and reducer</dt><dd>The brake holds a joint in position. The reducer lowers speed and increases torque.</dd></div>
+      <div><dt>V3 and V4</dt><dd>Controller protocols. Match the protocol to the arm and controller.</dd></div>
+      <div><dt>Repeatability</dt><dd>Variation in position over repeated returns to the same pose.</dd></div>
+    </dl>
+    <nav class="related"><a href="https://wiki.dobotoa.cn/">Dobot documentation</a><a href="docs/glossary.html">Editor glossary</a></nav>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="features.html">Tutorials</a>
+      <a href="shortcuts.html">Keyboard shortcuts</a>
+      <a href="docs/trouble.html">Troubleshooting</a>
+      <a href="thanks.html">Thanks</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="sitemap.html">Site map</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">Website source</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="../assets/layout.js?v=2"></script>
+</body>
+</html>

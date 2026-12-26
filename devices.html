@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>相机与跟焦 · CineArm</title>
+<meta name="description" content="Air4 的连接方式、Sony 远程控制和其他相机的监看方式。">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:title" content="相机与跟焦 · CineArm">
+<meta property="og:description" content="Air4 的连接方式、Sony 远程控制和其他相机的监看方式。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cinearm.top/devices.html">
+<meta property="og:image" content="https://cinearm.top/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/devices.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/devices.html">
+<link rel="stylesheet" href="assets/site.css?v=57">
+</head>
+<body class="page-devices">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img class="mark" src="app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="主导航">
+      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="robots.html">支持机型</a>
+      <a class="hide-sm" href="devices.html" aria-current="page">相机与跟焦</a>
+      <a class="hide-sm" href="basics.html">机械臂基础</a>
+      <a class="hide-sm" href="guide.html">选购指南</a>
+      <a class="hide-sm" href="plans.html">软件价格</a>
+      <a class="hide-sm" href="faq.html">常见问题</a>
+    </nav>
+    <nav class="utilities" aria-label="语言与下载">
+      <a class="cta" href="sitemap.html">全站目录</a>
+      <a class="lang" href="en/devices.html" hreflang="en">EN</a>
+      <a class="download-link" href="index.html#download">下载</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="features.html">软件教程</a>
+        <a href="robots.html">支持机型</a>
+        <a href="devices.html" aria-current="page">相机与跟焦</a>
+        <a href="basics.html">机械臂基础</a>
+        <a href="guide.html">选购指南</a>
+        <a href="plans.html">软件价格</a>
+        <a href="faq.html">常见问题</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="sitemap.html">全站目录</a>
+        <a href="thanks.html">鸣谢</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>相机与跟焦</h1>
+    <nav class="toc"><a href="#motor">Air4 跟焦马达</a><a href="#sony">Sony 相机控制</a><a href="#camera">其他相机</a><a href="#check">购买前确认</a></nav>
+  </div>
+</div>
+
+<section id="motor">
+  <div class="wrap">
+    <h2 class="h2">Air4 跟焦马达</h2>
+    <dl class="instructions">
+      <div><dt>蓝牙</dt><dd>可连接多台 Air4。在「控制轨 → 设备管理」里分别配对、标定和接管。</dd></div>
+      <div><dt>末端有线</dt><dd>可连接一台 Air4。需要匹配的末端接口、Tool485 设置和专用转接线，不能用普通 USB-C 线代替。</dd></div>
+      <div><dt>标定</dt><dd>标定时马达会转动。确认行程内没有阻挡。有线马达完成标定和回位后会自动接管。</dd></div>
+    </dl>
+    <nav class="related"><a href="docs/output.html">自定义控制轨</a><a href="docs/focus.html">跟焦与虚拟拉焦</a></nav>
+  </div>
+</section>
+
+<section id="sony">
+  <div class="wrap">
+    <h2 class="h2">Sony 相机控制</h2>
+    <dl class="instructions">
+      <div><dt>连接</dt><dd>macOS 和 Windows 可通过 USB 或 Wi-Fi 连接兼容机身。iPad 暂不支持 Sony 远程控制。</dd></div>
+      <div><dt>参数和录像</dt><dd>相机面板可以调整机身开放的快门、光圈、ISO、白平衡，也能开始和停止录像。</dd></div>
+      <div><dt>对焦</dt><dd>机身和镜头需要支持绝对位置控制。确认相机返回的模式是 MF，再独立调焦或绑定跟焦轨。</dd></div>
+      <div><dt>画面回传</dt><dd>在监看来源里选 Sony。能调参数的机身不一定支持画面回传。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="camera">
+  <div class="wrap">
+    <h2 class="h2">其他相机</h2>
+    <p>相机可以独立录制。用外接监视器或兼容的采集卡看画面，手动镜头可以配 Air4。</p>
+    <nav class="related"><a href="docs/monitor.html">监看与虚拟布景</a><a href="guide.html#adapter">相机转接板图纸</a></nav>
+  </div>
+</section>
+
+<section id="check">
+  <div class="wrap">
+    <h2 class="h2">购买前确认</h2>
+    <p>用准备购买的机身、固件和镜头组合，分别试录制、监看和对焦。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="features.html">软件教程</a>
+      <a href="shortcuts.html">快捷键表</a>
+      <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="thanks.html">鸣谢</a>
+      <a href="disclaimer.html">免责声明</a>
+      <a href="sitemap.html">全站目录</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="assets/layout.js?v=2"></script>
+</body>
+</html>

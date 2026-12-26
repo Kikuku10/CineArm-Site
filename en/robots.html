@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arms · CineArm</title>
+<meta name="description" content="Supported Dobot arms, payloads, reach, controller protocols and joint limits.">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:title" content="Arms · CineArm">
+<meta property="og:description" content="Supported Dobot arms, payloads, reach, controller protocols and joint limits.">
+<meta property="og:image" content="https://cinearm.top/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cinearm.top/en/robots.html">
+<meta property="og:locale" content="en">
+<link rel="icon" href="../app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../app-icon.svg">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/robots.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/robots.html">
+<link rel="alternate" hreflang="x-default" href="https://cinearm.top/robots.html">
+<link rel="stylesheet" href="../assets/site.css?v=57">
+</head>
+<body class="page-robots">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <img class="mark" src="../app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a class="hide-sm" href="features.html">Tutorials</a>
+      <a class="hide-sm" href="robots.html" aria-current="page">Arms</a>
+      <a class="hide-sm" href="devices.html">Cameras &amp; focus</a>
+      <a class="hide-sm" href="basics.html">Hardware basics</a>
+      <a class="hide-sm" href="guide.html">Buying guide</a>
+      <a class="hide-sm" href="plans.html">Pricing</a>
+      <a class="hide-sm" href="faq.html">FAQ</a>
+    </nav>
+    <nav class="utilities" aria-label="Language and downloads">
+      <a class="cta" href="sitemap.html">Site map</a>
+      <a class="lang" href="../robots.html" hreflang="zh-CN">中文</a>
+      <a class="download-link" href="index.html#download">Download</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="Menu" title="Menu"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="features.html">Tutorials</a>
+        <a href="robots.html" aria-current="page">Arms</a>
+        <a href="devices.html">Cameras &amp; focus</a>
+        <a href="basics.html">Hardware basics</a>
+        <a href="guide.html">Buying guide</a>
+        <a href="plans.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="shortcuts.html">Keyboard shortcuts</a>
+        <a href="sitemap.html">Site map</a>
+        <a href="thanks.html">Thanks</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Arms</h1>
+    <p class="lede">CineArm supports Dobot Nova5, CR5, CR10, CR10A and CR10V. Use the CR10A project profile for CR10V.</p>
+    <nav class="toc"><a href="#supported">Protocols</a><a href="#specs">Specifications</a><a href="#accessories">Controllers</a></nav>
+  </div>
+</div>
+
+<section id="supported">
+  <div class="wrap">
+    <h2 class="h2">Protocols and joint limits</h2>
+    <div class="table-wrap specs" tabindex="0" role="region" aria-label="Protocols and joint limits">
+      <table>
+        <thead>
+          <tr><th scope="col">Model</th><th scope="col">Max payload</th><th scope="col">Protocol</th><th scope="col">Physical robot</th><th scope="col">Virtual</th><th scope="col">J1</th><th scope="col">J2</th><th scope="col">J3</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="model">Nova 5</td><td class="n">5 kg</td><td>V4</td>
+            <td>Yes</td><td>Yes</td>
+            <td class="n">±359.8°</td><td class="n">±180°</td><td class="n">±160°</td>
+          </tr>
+          <tr>
+            <td class="model">CR5</td><td class="n">5 kg</td><td>V3</td>
+            <td>Yes</td><td>Yes</td>
+            <td class="n">±180°</td><td class="n">±180°</td><td class="n">±160°</td>
+          </tr>
+          <tr>
+            <td class="model">CR10</td><td class="n">10 kg</td><td>V3</td>
+            <td>Yes</td><td>Yes</td>
+            <td class="n">±355°</td><td class="n">±355°</td><td class="n">±160°</td>
+          </tr>
+          <tr>
+            <td class="model">CR10A / CR10V</td><td class="n">10 kg</td><td>V4</td>
+            <td>Yes</td><td>Yes</td>
+            <td class="n">±358°</td><td class="n">±358°</td><td class="n">±162°</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="specs">
+  <div class="wrap">
+    <h2 class="h2">Payload and reach</h2>
+    <div class="table-wrap specs" tabindex="0" role="region" aria-label="Payload and reach">
+      <table>
+        <thead><tr><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Reach</th><th scope="col">Arm weight</th><th scope="col">Repeatability</th><th scope="col">Protocol</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><td class="model">Nova 5</td><td class="n">5 kg</td><td class="n">850 mm</td><td class="n">14 kg</td><td class="n">±0.05 mm</td><td>V4</td><td>Light — one person can move it</td></tr>
+          <tr><td class="model">CR5</td><td class="n">5 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td>V3</td><td>Previous generation</td></tr>
+          <tr><td class="model">CR10</td><td class="n">10 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td>V3</td><td>Previous generation</td></tr>
+          <tr><td class="model">CR10A / CR10V</td><td class="n">10 kg</td><td class="n">1300 mm</td><td class="n">40 kg</td><td class="n">±0.03 mm</td><td>V4</td><td>The main choice for mid-size bodies</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A dash means no value is listed here. Verify the exact configuration against the equipment label and manufacturer documentation.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="h2">Choose a model</h2>
+    <dl class="instructions">
+      <div><dt>Payload</dt><dd>Include the camera, lens, motors, plates and cables. Check the centre of gravity and mounting arrangement against the manufacturer’s load chart.</dd></div>
+      <div><dt>Reach</dt><dd>Measure from the base to each camera pose. Check the route between the endpoints too.</dd></div>
+      <div><dt>Joint limits</dt><dd>For large rotations, check the actual travel of J4, J5 and J6 on that unit.</dd></div>
+    </dl>
+    <div id="tips"><nav class="related"><a href="guide.html#inspect">Used arm inspection</a><a href="guide.html#price">Hardware budget</a></nav></div>
+  </div>
+</section>
+
+<section id="accessories">
+  <div class="wrap">
+    <h2 class="h2">Controller specifications</h2>
+    <div class="table-wrap stacked">
+      <table role="table">
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">Item</th><th role="columnheader" scope="col">Fits</th><th role="columnheader" scope="col">Key specs</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td class="model" role="cell">Controller CC262 / CC263</td><td role="cell"><span class="cell-label" aria-hidden="true">Fits</span>CRA 3–16 kg</td><td class="n" role="cell"><span class="cell-label" aria-hidden="true">Key specs</span>345 × 345 × 145 mm · 9.5 kg (AC) / 8.5 kg (DC)</td></tr>
+          <tr role="row"><td class="model" role="cell">SimBOX</td><td role="cell"><span class="cell-label" aria-hidden="true">Fits</span>Nova series</td><td class="n" role="cell"><span class="cell-label" aria-hidden="true">Key specs</span>193 × 122 × 35 mm · 0.8 kg</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Specifications are from Dobot’s February 2026 industrial robot selection guide and earlier model documentation.</p>
+    <nav class="related"><a href="https://wiki.dobotoa.cn/">Dobot documentation</a><a href="devices.html">Cameras &amp; focus</a></nav>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="features.html">Tutorials</a>
+      <a href="shortcuts.html">Keyboard shortcuts</a>
+      <a href="docs/trouble.html">Troubleshooting</a>
+      <a href="thanks.html">Thanks</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="sitemap.html">Site map</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">Website source</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="../assets/layout.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自定义控制轨 · CineArm</title>
+<meta name="description" content="分开控制跟焦、变焦或其他设备。">
+<meta property="og:title" content="自定义控制轨 · CineArm">
+<meta property="og:description" content="分开控制跟焦、变焦或其他设备。">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" href="../app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css?v=57">
+<link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/docs/output.html">
+<link rel="alternate" hreflang="en" href="https://cinearm.top/en/docs/output.html">
+</head>
+<body class="page-article">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">
+      <img class="mark" src="../app-icon.svg" alt="" width="28" height="28">
+      CineArm
+    </a>
+    <nav class="primary" aria-label="主导航">
+      <a class="hide-sm" href="../features.html" aria-current="page">软件教程</a>
+      <a class="hide-sm" href="../robots.html">支持机型</a>
+      <a class="hide-sm" href="../devices.html">相机与跟焦</a>
+      <a class="hide-sm" href="../basics.html">机械臂基础</a>
+      <a class="hide-sm" href="../guide.html">选购指南</a>
+      <a class="hide-sm" href="../plans.html">软件价格</a>
+      <a class="hide-sm" href="../faq.html">常见问题</a>
+    </nav>
+    <nav class="utilities" aria-label="语言与下载">
+      <a class="cta" href="../sitemap.html">全站目录</a>
+      <a class="lang" href="../en/docs/output.html" hreflang="en">EN</a>
+      <a class="download-link" href="../index.html#download">下载</a>
+    </nav>
+    <details class="nav-drop">
+      <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
+      <div class="nav-drop__panel">
+        <a href="../features.html" aria-current="page">软件教程</a>
+        <a href="../robots.html">支持机型</a>
+        <a href="../devices.html">相机与跟焦</a>
+        <a href="../basics.html">机械臂基础</a>
+        <a href="../guide.html">选购指南</a>
+        <a href="../plans.html">软件价格</a>
+        <a href="../faq.html">常见问题</a>
+        <a href="../shortcuts.html">快捷键表</a>
+        <a href="../sitemap.html">全站目录</a>
+        <a href="../thanks.html">鸣谢</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<div class="docs">
+      <aside class="docs-nav">
+        <details class="docs-toc" open>
+          <summary><span>目录</span><b>全部教程</b></summary>
+          <p class="docs-nav__label">全部教程</p>
+          <ol>
+        <li><a href="workspace.html"><span class="num">01</span>虚拟机械臂入门</a></li>
+        <li><a href="project.html"><span class="num">02</span>项目与场景</a></li>
+        <li><a href="gallery.html"><span class="num">03</span>存点与复用</a></li>
+        <li><a href="timeline.html"><span class="num">04</span>时间线</a></li>
+        <li><a href="edit.html"><span class="num">05</span>记录和修改机位</a></li>
+        <li><a href="path.html"><span class="num">06</span>七种运动路径</a></li>
+        <li><a href="speed.html"><span class="num">07</span>速度曲线与自动时间</a></li>
+        <li><a href="target.html"><span class="num">08</span>目标与镜头朝向</a></li>
+        <li><a href="node.html"><span class="num">09</span>节点编排</a></li>
+        <li><a href="manual.html"><span class="num">10</span>自由运动</a></li>
+        <li><a href="load.html"><span class="num">11</span>负载与相机安装</a></li>
+        <li><a href="focus.html"><span class="num">12</span>跟焦与虚拟拉焦</a></li>
+        <li><a href="output.html" aria-current="page"><span class="num">13</span>自定义控制轨</a></li>
+        <li><a href="monitor.html"><span class="num">14</span>监看与虚拟布景</a></li>
+        <li><a href="audio.html"><span class="num">15</span>音频与节拍</a></li>
+        <li><a href="send.html"><span class="num">16</span>实机执行</a></li>
+        <li><a href="shortcuts.html"><span class="num">17</span>快捷键与末端按键</a></li>
+        <li><a href="settings.html"><span class="num">18</span>偏好设置</a></li>
+        <li><a href="trouble.html"><span class="num">19</span>连接和运行故障</a></li>
+        <li><a href="glossary.html"><span class="num">20</span>软件术语</a></li>
+          </ol>
+        </details>
+      </aside>
+  <main class="docs-main">
+    <p class="crumb"><a href="../features.html">软件教程</a> / <a href="../features.html#load">相机和音频</a></p>
+    <h1>自定义控制轨</h1>
+    <figure class="shot">
+      <a href="../assets/img/editor/output-zh.webp"><img src="../assets/img/editor/output-zh.webp" width="2160" height="1350" alt="主跟焦和单独绑定虚拟焦点的移焦轨道"></a>
+    </figure>
+    <dl class="instructions">
+      <div><dt>新增轨道</dt><dd>在「控制轨」里点「新增控制轨」，输入名称。设备还没到，可以先选「未绑定」。</dd></div>
+      <div><dt>绑定设备</dt><dd>到「设备管理」核对设备名称。多台蓝牙 Air4 要分别标定、分别绑定。</dd></div>
+      <div><dt>记录位置</dt><dd>在轨道卡片上调节位置即可记录。只创建轨道或换绑定不会自动打点。</dd></div>
+      <div><dt>接管</dt><dd>一个场景里，同一个位置输出只能绑定一条轨道。重新打开项目后，还要检查设备连接和接管状态。</dd></div>
+    </dl>
+    <nav class="pager"><a href="focus.html">← 跟焦与虚拟拉焦</a><a href="monitor.html">监看与虚拟布景 →</a></nav>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
+    <nav>
+      <a href="../index.html">首页</a>
+      <a href="../features.html">软件教程</a>
+      <a href="../shortcuts.html">快捷键表</a>
+      <a href="../docs/trouble.html">连接和运行故障</a>
+      <a href="../thanks.html">鸣谢</a>
+      <a href="../disclaimer.html">免责声明</a>
+      <a href="../sitemap.html">全站目录</a>
+      <a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a>
+    </nav>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="../assets/layout.js?v=2"></script>
+</body>
+</html>
