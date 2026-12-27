@@ -130,12 +130,13 @@
 <section id="antishake">
   <div class="wrap">
     <h2 class="h2">Smoothing and stabilization</h2>
-    <p>Corner blending changes where the camera travels. A speed profile changes when it speeds up or slows down. To judge the shake, compare the footage.</p>
+    <p>Standard path smoothing and speed curves define the planned move. A smooth graph alone cannot prove that the software suppresses mechanical vibration.</p>
     <dl class="instructions">
       <div><dt>Corner blending (CP)</dt><dd>A move from A through B to C can round the corner near B and miss the exact position. A larger blend can increase that deviation. If B matters, use Smoothing II in CineArm and check the 3D path.</dd></div>
       <div><dt>Speed profiles</dt><dd>On a fixed path, a segmented S-curve or quintic smoothing adjusts how the move starts, accelerates, slows and stops.</dd></div>
-      <div><dt>Vibration suppression</dt><dd>A system can address mechanical vibration in the controller or by shaping commands before sending them. Ask which vibration it targets and which modes support it. Compare actual footage.</dd></div>
-      <div><dt>Camera stabilization</dt><dd>In-body, lens and electronic stabilization affect the recorded image. Turn them off for the baseline when assessing the arm and mount.</dd></div>
+      <div><dt>Controller firmware</dt><dd>The robot manufacturer determines which real-time suppression functions the controller provides. Dobot’s 3.5.7.0 release notes say start-stop vibration suppression defaults to on for the CR series. Check support for vibration during motion separately, including the command mode you use.</dd></div>
+      <div><dt>Input shaping</dt><dd>Software can also shape commands before sending them to reduce a specific vibration. This can work without a firmware change. Ask which vibration the software targets and request test results.</dd></div>
+    <div><dt>Camera stabilization</dt><dd>In-body, lens and electronic stabilization affect the recorded image. Turn them off for the baseline when assessing the arm and mount.</dd></div>
     </dl>
     <figure class="shot chapter-preview">
       <a href="../assets/img/velocity-compare.jpg"><img src="../assets/img/velocity-compare.jpg" alt="Segmented S-curve and quintic profiles" loading="lazy" width="1600" height="1271"></a>

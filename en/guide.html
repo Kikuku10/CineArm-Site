@@ -136,18 +136,21 @@
 <section id="antishake">
   <div class="wrap">
     <h2 class="h2">How to test a stabilization claim</h2>
-    <p>When a seller offers “stabilization,” I ask two questions. <b>Does it change the path, adjust the timing or suppress mechanical vibration? Will it work with the software I plan to use?</b></p>
-    <h3 class="subheading">Shoot the same move twice</h3>
-    <p>Have a trained operator shoot one take with the bundled software and one with the factory pendant, following the manufacturer’s instructions. Keep the arm, base, camera, lens, focal length, shutter speed and payload the same. Start with camera stabilization off. Match the path, speed and duration as closely as possible.</p>
-    <p>Ask for both original clips without stabilization in post. Follow a straight edge in the frame through the start, turn, reversal and stop. Look for a sudden jump as the arm changes direction, then count any oscillations after it stops.</p>
+    <p><b>Corner blending, S-curves and quintic smoothing are standard motion planning. Software that only plans and sends a trajectory adds no dedicated vibration suppression of its own.</b></p>
+    <p>When a seller claims to have proprietary stabilization, I ask how it handles vibration at starts and stops, then how it handles vibration during the move. Which parts come from the robot manufacturer’s controller? What did the seller develop?</p>
+    <p>If the seller claims to have developed custom firmware with the manufacturer, ask for its version, release notes and a comparison with stock firmware. I wouldn’t pay twice for a standard feature.</p>
+    <h3 class="subheading">Send the same trajectory two ways</h3>
+    <p>Ask a trained operator to follow the manufacturer’s instructions. Send the move from the bundled computer software, then from the manufacturer’s teach pendant software. Keep the same arm, base, camera and payload. Turn off camera stabilization and keep focal length and shutter speed fixed.</p>
+    <p>Check the actual path, speed and duration of both takes. Slowing down or cutting a corner can make a shot look steadier on its own.</p>
+    <p>Ask for both original clips without stabilization in post. Watch a door frame or the edge of a product. Look for a jump at the start, fine vibration during motion and jolts on reversals. Time how long it takes the image to settle after the stop.</p>
     <dl class="instructions">
-      <div><dt>Both shake equally</dt><dd>The test shows no extra benefit from the bundled software. I wouldn’t pay a premium on the strength of a smooth graph alone.</dd></div>
-      <div><dt>Only the pendant is steady</dt><dd>If you shoot from the computer, judge the clip recorded that way. Ask the seller to check the actual paths, speeds and command delivery.</dd></div>
-      <div><dt>Only the computer is steady</dt><dd>Check whether the software slowed down or cut a corner. Even a small shortcut can spoil a pass along the edge of a product.</dd></div>
-      <div><dt>Both are steady</dt><dd>Both methods worked for this shot. These two clips alone cannot tell you which feature made the difference.</dd></div>
+      <div><dt>Both shake equally</dt><dd>The bundled software showed no extra suppression in this test.</dd></div>
+      <div><dt>Only the pendant is steady</dt><dd>If you shoot from the computer, judge the clip recorded that way.</dd></div>
+      <div><dt>Only the computer is steady</dt><dd>Ask what the software changed. Compare the same software with suppression on and off.</dd></div>
+      <div><dt>Both are steady</dt><dd>Both methods work for this shot. The footage alone cannot identify whose algorithm made the difference.</dd></div>
     </dl>
-    <h3 class="subheading">Can the seller switch vibration suppression on and off?</h3>
-    <p>If the manufacturer provides a separate vibration suppression switch, ask the seller to change only that setting and repeat the shot in the same software. Compare the amount of shake at the same point and the time it takes to settle. Leave collision detection, limits and other safeguards unchanged.</p>
+    <h3 class="subheading">Change only the suppression setting</h3>
+    <p>If there’s a dedicated switch, ask the seller to record several takes with it on and off. Compare shake at the same point, settling time and total move duration. Leave collision detection, limits and other safeguards unchanged.</p>
     <h3 class="subheading">Check the camera separately</h3>
     <p>Keep the move fixed. Test in-body, lens and electronic stabilization one at a time. If one setting makes the image drift or spring back after a stop, turn it off and repeat the shot.</p>
     <div class="callout"><p>On my used CR10A, the third joint jolted during reversals, even with the factory pendant. If this happens, stop the test and keep the original footage, audio and joint feedback for the seller or manufacturer.</p></div>
