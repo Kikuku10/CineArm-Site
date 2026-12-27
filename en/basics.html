@@ -130,12 +130,18 @@
 <section id="antishake">
   <div class="wrap">
     <h2 class="h2">Smoothing and stabilization</h2>
+    <p>Corner blending changes where the camera travels. A speed profile changes when it speeds up or slows down. To judge the shake, compare the footage.</p>
     <dl class="instructions">
-      <div><dt>Motion planning</dt><dd>Smoothing changes the route through a corner. Speed curves determine when the camera accelerates, decelerates and stops.</dd></div>
-      <div><dt>Mechanical vibration</dt><dd>Check the base, mount, load and joint condition. Consult the controller specifications for vibration suppression features.</dd></div>
-      <div><dt>Camera stabilization</dt><dd>Compare the same shot with and without in-body, lens or electronic stabilization before choosing a setting.</dd></div>
+      <div><dt>Corner blending (CP)</dt><dd>A move from A through B to C can round the corner near B and miss the exact position. A larger blend can increase that deviation. If B matters, use Smoothing II in CineArm and check the 3D path.</dd></div>
+      <div><dt>Speed profiles</dt><dd>On a fixed path, a segmented S-curve or quintic smoothing adjusts how the move starts, accelerates, slows and stops.</dd></div>
+      <div><dt>Vibration suppression</dt><dd>A system can address mechanical vibration in the controller or by shaping commands before sending them. Ask which vibration it targets and which modes support it. Compare actual footage.</dd></div>
+      <div><dt>Camera stabilization</dt><dd>In-body, lens and electronic stabilization affect the recorded image. Turn them off for the baseline when assessing the arm and mount.</dd></div>
     </dl>
-    <nav class="related"><a href="docs/speed.html">Speed curves and timing</a></nav>
+    <figure class="shot chapter-preview">
+      <a href="../assets/img/velocity-compare.jpg"><img src="../assets/img/velocity-compare.jpg" alt="Segmented S-curve and quintic profiles" loading="lazy" width="1600" height="1271"></a>
+      <figcaption>The same joint moves 30° in four seconds. Orange shows a segmented S-curve and blue shows quintic smoothing. The plots show velocity, acceleration and jerk, from top to bottom. They contain no measurement of camera shake.</figcaption>
+    </figure>
+    <nav class="related"><a href="guide.html#antishake">How to test stabilization</a><a href="docs/path.html">Seven motion paths</a><a href="docs/speed.html">Speed curves and timing</a></nav>
   </div>
 </section>
 
