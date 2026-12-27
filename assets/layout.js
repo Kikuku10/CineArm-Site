@@ -152,56 +152,25 @@
     });
   }
 
-  // Keep the image links usable without dialog support.
-  const shots = document.querySelectorAll('.screen, .docs-main .shot a, .chapter-preview a');
-  if (!shots.length || !window.HTMLDialogElement?.prototype.showModal) return;
-  const viewer = document.createElement('dialog');
-  const close = document.createElement('button');
-  const caption = document.createElement('span');
-  const image = document.createElement('img');
-  close.setAttribute('aria-label',english?'Close':'关闭');
-  close.textContent = '×';
-  viewer.append(caption,close,image);
-  document.body.append(viewer);
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  function zoom(opening) {
-    if (!viewer.animate || reduced.matches) {
-      if (!opening) viewer.close();
-      return;
-    }
-    const start = {opacity:0, transform:'translateY(6px) scale(.98)'};
-    const end = {opacity:1, transform:'none'};
-    const motion = viewer.animate(opening?[start,end]:[end,start], {
-      duration:opening?160:120, easing:opening?'cubic-bezier(.2,.75,.25,1)':'ease-in'
+  // Guide images keep a working link to the original if dialogs are unavailable.
+  const shots = document.querySelectorAll('.docs-main .shot a, .chapter-preview a');
+  if (shots.length && typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+    const viewer = document.createElement('dialog');
+    const close = document.createElement('button');
+    const image = document.createElement('img');
+    close.setAttribute('aria-label',english?'Close':'关闭');
+    close.textContent = '×';
+    viewer.append(close,image);
+    document.body.append(viewer);
+    viewer.addEventListener('click', () => viewer.close());
+    for (const link of shots) link.addEventListener('click', event => {
+      if (event.ctrlKey || event.shiftKey || event.altKey || event.metaKey) return;
+      event.preventDefault();
+      image.src = link.href;
+      image.alt = link.querySelector('img').alt;
+      viewer.setAttribute('aria-label',image.alt);
+      viewer.showModal();
     });
-    if (!opening) motion.onfinish = () => viewer.close();
-  }
-  function dismiss(event) {
-    event.preventDefault();
-    if (viewer.classList.contains('closing')) return;
-    viewer.classList.add('closing');
-    zoom(false);
-  }
-  viewer.addEventListener('click',dismiss);
-  viewer.addEventListener('cancel',dismiss);
-  image.onload = image.onerror = () => viewer.classList.remove('loading');
-  function show(link) {
-    viewer.classList.remove('closing');
-    viewer.classList.add('loading');
-    image.src = link.href;
-    caption.textContent = image.alt = link.querySelector('img').alt;
-    viewer.setAttribute('aria-label',image.alt);
-    viewer.showModal();
-    zoom(true);
-  }
-  for (const link of shots) link.addEventListener('click', event => {
-    if (event.ctrlKey || event.shiftKey || event.altKey || event.metaKey) return;
-    event.preventDefault();
-    show(link);
-  });
-  const expand = document.querySelector('.switcher button');
-  if (expand) {
-    expand.hidden = false;
-    expand.addEventListener('click',() => show(document.querySelector('.screen')));
   }
 })();
+
