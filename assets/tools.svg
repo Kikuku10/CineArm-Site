@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="book" viewBox="0 0 24 24">
+    <path d="M3 4h5c2 0 4 1 4 3 0-2 2-3 4-3h5v15h-5c-2 0-3 .5-4 1.5C11 19.5 10 19 8 19H3ZM12 7v13M6 8h3m-3 4h3m6-4h3m-3 4h3"/>
+  </symbol>
+  <symbol id="arm" viewBox="0 0 24 24">
+    <path d="M3 21h16M6 21v-4h10v4m-7-4-3-5m7 5-4-7m-3-3 4-4 8 5-2 3-5-4-2 3M19 8l3 2-2 5-4-3z"/>
+    <circle cx="6.5" cy="10" r="2.5"/>
+  </symbol>
+  <symbol id="camera" viewBox="0 0 24 24">
+    <path d="M3 6h4l2-3h6l2 3h4v14H3ZM17.5 9H19"/><circle cx="12" cy="13" r="4.5"/>
+  </symbol>
+  <symbol id="cube" viewBox="0 0 24 24">
+    <path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10"/>
+  </symbol>
+  <symbol id="checklist" viewBox="0 0 24 24">
+    <path d="M8 4H4v17h16V4h-4M8 2h8v4H8ZM7 11l1 1 2-3m3 2h4m-10 5 1 1 2-3m3 2h4"/>
+  </symbol>
+  <symbol id="card" viewBox="0 0 24 24">
+    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 15h5"/>
+  </symbol>
+  <symbol id="notice" viewBox="0 0 24 24">
+    <path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9l-5 3v-3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM7 8h10M7 12h6"/>
+  </symbol>
+  <symbol id="keyboard" viewBox="0 0 24 24">
+    <rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.1M9 9h.1m4 0h.1m4 0h.1M5 12h.1m4 0h.1m4 0h.1m4 0h.1M8 15h8"/>
+  </symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 4 13C-2 6 7 0 12 6c5-6 14 0 8 7Z"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><path d="m11 4 8 8-8 8-8-8Zm8-2v5m-2.5-2.5h5"/></symbol>
+  <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M12 17v4M7 21h10"/></symbol>
+  <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="restore" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m-6 12v-6h6M9 21v-6H3"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3l14 9-14 9Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+</svg>
