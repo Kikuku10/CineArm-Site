@@ -15,7 +15,7 @@
 <link rel="icon" href="app-icon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/guide.html">
 <link rel="alternate" hreflang="en" href="https://cinearm.top/en/guide.html">
-<link rel="stylesheet" href="assets/site.css?v=57">
+<link rel="stylesheet" href="assets/site.css?v=58">
 </head>
 <body class="page-guide">
 
@@ -26,7 +26,7 @@
       CineArm
     </a>
     <nav class="primary" aria-label="主导航">
-      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="features.html">使用指南</a>
       <a class="hide-sm" href="robots.html">支持机型</a>
       <a class="hide-sm" href="devices.html">相机与跟焦</a>
       <a class="hide-sm" href="basics.html">机械臂基础</a>
@@ -35,23 +35,26 @@
       <a class="hide-sm" href="faq.html">常见问题</a>
     </nav>
     <nav class="utilities" aria-label="语言与下载">
-      <a class="cta" href="sitemap.html">全站目录</a>
+      <a class="cta" href="sitemap.html" aria-label="搜索与目录"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>目录</span></a>
       <a class="lang" href="en/guide.html" hreflang="en">EN</a>
-      <a class="download-link" href="index.html#download">下载</a>
+      <a class="download-link" href="download.html">下载</a>
     </nav>
     <details class="nav-drop">
       <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
       <div class="nav-drop__panel">
-        <a href="features.html">软件教程</a>
+        <a href="docs/workspace.html">新手入门</a>
+        <a href="features.html">使用指南</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="faq.html">常见问题</a>
+        <a href="docs/trouble.html#feedback">反馈问题</a>
         <a href="robots.html">支持机型</a>
         <a href="devices.html">相机与跟焦</a>
         <a href="basics.html">机械臂基础</a>
         <a href="guide.html" aria-current="page">选购指南</a>
+        <a href="download.html#dobot">越疆软件下载</a>
         <a href="plans.html">软件价格</a>
-        <a href="faq.html">常见问题</a>
-        <a href="shortcuts.html">快捷键表</a>
-        <a href="sitemap.html">全站目录</a>
         <a href="thanks.html">鸣谢</a>
+        <a href="sitemap.html">搜索与目录</a>
       </div>
     </details>
   </div>
@@ -62,10 +65,13 @@
   <div class="wrap">
     <h1>选购指南</h1>
     <p class="lede">我买过一套 Nova5，也买过一台二手 CR10A。下面是我的账单和验机清单。</p>
-    <details class="section-list" open><summary>本页目录</summary><nav class="toc"><a href="#buy">问卖家</a><a href="#price">硬件预算</a><a href="#modules">底座和转接板</a><a href="#software">软件授权</a><a href="#inspect">二手验机</a><a href="#safety">现场安全</a><a href="#story">我的购买经历</a></nav></details>
+    <nav class="related"><a href="features.html">软件使用指南</a><a href="download.html#dobot">越疆控制软件下载</a></nav>
   </div>
 </div>
 
+<div class="reading wrap">
+  <aside class="chapter-nav"><details class="section-list" open><summary>本页目录</summary><nav class="toc"><a href="#buy">问卖家</a><a href="#price">硬件预算</a><a href="#modules">底座</a><a href="#adapter">转接板图纸</a><a href="#software">套餐软件</a><a href="#inspect">二手验机</a><a href="#safety">现场安全</a><a href="#story">我的购买经历</a></nav></details></aside>
+  <div class="chapters">
 <section id="buy">
   <div class="wrap">
     <h2 class="h2">下单前问卖家</h2>
@@ -98,7 +104,8 @@
     <p>我的底座做了一个月。第一家工厂打错了孔，第二家做的底面不平。下单前要确认安装图、孔距、公差、平面度和返工期限。</p>
     <h3 class="subheading" id="adapter">法兰转接板图纸</h3>
     <p>原配转接板只靠一颗螺丝锁紧，我又画了一块，适配阿卡、小隼等快装系统。加工前请按自己的法兰和快装座核对尺寸。</p>
-    <nav class="related"><a href="https://makerworld.com.cn/zh/models/3162541-ji-jie-bi-fa-lan-xiang-ji-zhuan-jie-ban#profileId-3727934">在 MakerWorld 下载图纸</a><a href="docs/load.html">负载与相机安装</a></nav>
+    <p class="note">如果链接打不开，在 MakerWorld 中国站搜索“机械臂法兰相机转接板”，模型编号 3162541。</p>
+    <nav class="related"><a target="_blank" rel="noopener noreferrer" href="https://makerworld.com.cn/zh/models/3162541-ji-jie-bi-fa-lan-xiang-ji-zhuan-jie-ban#profileId-3727934">在 MakerWorld 下载图纸</a><a href="docs/load.html">负载与相机安装</a></nav>
   </div>
 </section>
 
@@ -144,6 +151,8 @@
     <div id="ask"><nav class="related"><a href="docs/trouble.html#feedback">反馈软件问题</a></nav></div>
   </div>
 </section>
+  </div>
+</div>
 </main>
 
 <footer>
@@ -151,9 +160,11 @@
     <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
     <nav>
       <a href="index.html">首页</a>
-      <a href="features.html">软件教程</a>
+      <a href="features.html">使用指南</a>
+      <a href="download.html">下载</a>
       <a href="shortcuts.html">快捷键表</a>
       <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="docs/trouble.html#feedback">反馈问题</a>
       <a href="thanks.html">鸣谢</a>
       <a href="disclaimer.html">免责声明</a>
       <a href="sitemap.html">全站目录</a>
@@ -163,6 +174,6 @@
 </footer>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="assets/layout.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
 </body>
 </html>

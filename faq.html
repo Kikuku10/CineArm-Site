@@ -15,7 +15,7 @@
 <link rel="icon" href="app-icon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/faq.html">
 <link rel="alternate" hreflang="en" href="https://cinearm.top/en/faq.html">
-<link rel="stylesheet" href="assets/site.css?v=57">
+<link rel="stylesheet" href="assets/site.css?v=58">
 </head>
 <body class="page-faq">
 
@@ -26,7 +26,7 @@
       CineArm
     </a>
     <nav class="primary" aria-label="主导航">
-      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="features.html">使用指南</a>
       <a class="hide-sm" href="robots.html">支持机型</a>
       <a class="hide-sm" href="devices.html">相机与跟焦</a>
       <a class="hide-sm" href="basics.html">机械臂基础</a>
@@ -35,23 +35,26 @@
       <a class="hide-sm" href="faq.html" aria-current="page">常见问题</a>
     </nav>
     <nav class="utilities" aria-label="语言与下载">
-      <a class="cta" href="sitemap.html">全站目录</a>
+      <a class="cta" href="sitemap.html" aria-label="搜索与目录"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>目录</span></a>
       <a class="lang" href="en/faq.html" hreflang="en">EN</a>
-      <a class="download-link" href="index.html#download">下载</a>
+      <a class="download-link" href="download.html">下载</a>
     </nav>
     <details class="nav-drop">
       <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
       <div class="nav-drop__panel">
-        <a href="features.html">软件教程</a>
+        <a href="docs/workspace.html">新手入门</a>
+        <a href="features.html">使用指南</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="faq.html" aria-current="page">常见问题</a>
+        <a href="docs/trouble.html#feedback">反馈问题</a>
         <a href="robots.html">支持机型</a>
         <a href="devices.html">相机与跟焦</a>
         <a href="basics.html">机械臂基础</a>
         <a href="guide.html">选购指南</a>
+        <a href="download.html#dobot">越疆软件下载</a>
         <a href="plans.html">软件价格</a>
-        <a href="faq.html" aria-current="page">常见问题</a>
-        <a href="shortcuts.html">快捷键表</a>
-        <a href="sitemap.html">全站目录</a>
         <a href="thanks.html">鸣谢</a>
+        <a href="sitemap.html">搜索与目录</a>
       </div>
     </details>
   </div>
@@ -61,6 +64,7 @@
 <div class="page-hero">
   <div class="wrap">
     <h1>常见问题</h1>
+    <nav class="related"><a href="download.html">下载 CineArm</a><a href="download.html#dobot">越疆软件下载</a><a href="docs/trouble.html#feedback">反馈问题</a></nav>
 
   </div>
 </div>
@@ -71,11 +75,11 @@
     <div class="faq">
       <details id="try">
         <summary>需要先付钱吗？</summary>
-        <div class="a"><p>不用。安装后就能用免费版。</p><a href="index.html#download">下载安装包 →</a></div>
+        <div class="a"><p>不用。安装后就能用免费版。</p><a href="download.html">下载安装包 →</a></div>
       </details>
       <details id="os">
         <summary>支持哪些系统？</summary>
-        <div class="a"><p>Apple 芯片的 Mac、Windows x64 和 iPad。iPad 安装包需要自行签名。</p><a href="index.html#download">系统要求 →</a></div>
+        <div class="a"><p>Apple 芯片的 Mac、Windows x64 和 iPad。iPad 安装包需要自行签名。</p><a href="download.html#systems">系统要求 →</a></div>
       </details>
       <details id="virtual">
         <summary>没有机械臂能用吗？</summary>
@@ -107,7 +111,7 @@
       </details>
       <details id="camera">
         <summary>相机怎么固定到机械臂上？</summary>
-        <div class="a"><p>用法兰转接板连接机械臂末端和相机快装座。加工前先核对孔距和快装规格。</p><a href="guide.html#adapter">下载图纸 →</a></div>
+        <div class="a"><p>用法兰转接板连接机械臂末端和相机快装座。加工前先核对孔距和快装规格。</p><a href="guide.html#adapter">查看图纸和下载地址 →</a></div>
       </details>
       <details id="basics">
         <summary>控制柜和示教器有什么区别？</summary>
@@ -151,9 +155,11 @@
     <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
     <nav>
       <a href="index.html">首页</a>
-      <a href="features.html">软件教程</a>
+      <a href="features.html">使用指南</a>
+      <a href="download.html">下载</a>
       <a href="shortcuts.html">快捷键表</a>
       <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="docs/trouble.html#feedback">反馈问题</a>
       <a href="thanks.html">鸣谢</a>
       <a href="disclaimer.html">免责声明</a>
       <a href="sitemap.html">全站目录</a>
@@ -163,6 +169,6 @@
 </footer>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="assets/layout.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
 </body>
 </html>

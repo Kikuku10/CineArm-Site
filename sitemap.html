@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>全站目录 · CineArm</title>
-<meta name="description" content="下载、软件教程、硬件资料、价格和问题反馈。">
+<meta name="description" content="下载、使用指南、硬件资料、价格和问题反馈。">
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="app-icon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/sitemap.html">
 <link rel="alternate" hreflang="en" href="https://cinearm.top/en/sitemap.html">
-<link rel="stylesheet" href="assets/site.css?v=57">
+<link rel="stylesheet" href="assets/site.css?v=58">
 </head>
 <body class="page-sitemap">
 
@@ -20,7 +20,7 @@
       CineArm
     </a>
     <nav class="primary" aria-label="主导航">
-      <a class="hide-sm" href="features.html">软件教程</a>
+      <a class="hide-sm" href="features.html">使用指南</a>
       <a class="hide-sm" href="robots.html">支持机型</a>
       <a class="hide-sm" href="devices.html">相机与跟焦</a>
       <a class="hide-sm" href="basics.html">机械臂基础</a>
@@ -29,23 +29,26 @@
       <a class="hide-sm" href="faq.html">常见问题</a>
     </nav>
     <nav class="utilities" aria-label="语言与下载">
-      <a class="cta" href="sitemap.html" aria-current="page">全站目录</a>
+      <a class="cta" href="sitemap.html" aria-current="page" aria-label="搜索与目录"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>目录</span></a>
       <a class="lang" href="en/sitemap.html" hreflang="en">EN</a>
-      <a class="download-link" href="index.html#download">下载</a>
+      <a class="download-link" href="download.html">下载</a>
     </nav>
     <details class="nav-drop">
       <summary aria-label="菜单" title="菜单"><span class="bars"><i></i><i></i><i></i></span></summary>
       <div class="nav-drop__panel">
-        <a href="features.html">软件教程</a>
+        <a href="docs/workspace.html">新手入门</a>
+        <a href="features.html">使用指南</a>
+        <a href="shortcuts.html">快捷键表</a>
+        <a href="faq.html">常见问题</a>
+        <a href="docs/trouble.html#feedback">反馈问题</a>
         <a href="robots.html">支持机型</a>
         <a href="devices.html">相机与跟焦</a>
         <a href="basics.html">机械臂基础</a>
         <a href="guide.html">选购指南</a>
+        <a href="download.html#dobot">越疆软件下载</a>
         <a href="plans.html">软件价格</a>
-        <a href="faq.html">常见问题</a>
-        <a href="shortcuts.html">快捷键表</a>
-        <a href="sitemap.html" aria-current="page">全站目录</a>
         <a href="thanks.html">鸣谢</a>
+        <a href="sitemap.html" aria-current="page">搜索与目录</a>
       </div>
     </details>
   </div>
@@ -55,6 +58,10 @@
 <div class="page-hero">
   <div class="wrap">
     <h1>全站目录</h1>
+    <div class="finder" hidden>
+      <label class="query"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" type="search" aria-label="搜索全站目录" placeholder="搜索下载、型号、指南或问题" autocomplete="off"></label>
+      <p class="results" role="status" aria-live="polite"></p>
+    </div>
 
   </div>
 </div>
@@ -64,12 +71,15 @@
     <h2 class="h2">下载和使用</h2>
     <ul class="directory">
       <li><a href="index.html">首页</a></li>
-      <li><a href="index.html#download">下载安装包</a></li>
-      <li><a href="index.html#dobot">越疆 V3 / V4 软件下载</a></li>
-      <li><a href="features.html">软件教程</a></li>
-      <li><a href="shortcuts.html">快捷键表</a></li>
-      <li><a href="plans.html">软件价格</a></li>
-      <li><a href="faq.html">常见问题</a></li>
+      <li><a href="download.html" data-terms="下载 安装 软件 免费 苹果 Mac macOS Apple M1 M2 M3 M4 M5 Windows Win64 exe iPad IPA ZIP 侧载 installation installer download">下载 CineArm</a></li>
+      <li><a href="download.html#dobot" data-terms="官方 原厂 越疆 控制器 控制软件 DobotStudio Pro CRStudio 固件 V3 V4 CR5 CR10 CR10A CR10V Nova5 安卓 Android win64 manufacturer">越疆 V3 / V4 软件下载</a></li>
+      <li><a href="features.html" data-terms="使用说明 教程 手册 指南 新手入门 软件教程 manual tutorials getting started">使用指南</a></li>
+      <li><a href="shortcuts.html" data-terms="快捷键 键盘 打印 A4 shortcut keys">快捷键表</a></li>
+      <li><a href="plans.html" data-terms="授权 激活 购买 买断 999 价格 免费 Studio license cost activation">软件价格</a></li>
+      <li><a href="faq.html" data-terms="常见问题 答疑 FAQ help">常见问题</a></li>
+      <li><a href="docs/workspace.html" data-terms="教程 指南 入门 虚拟实机 模拟 新手 预演 第一条镜头 Nova5 keyframe tutorial start virtual practice">新手入门</a></li>
+      <li><a href="download.html#systems" data-terms="macOS Windows iPad 签名 公证 WebView2 操作系统 requirements setup sideload">系统要求与安装</a></li>
+      <li><a href="plans.html#buy" data-terms="购买 授权 账号 微信 联系 999 account licence activation">购买 Studio</a></li>
     </ul>
   </div>
 </section>
@@ -78,40 +88,46 @@
   <div class="wrap">
     <h2 class="h2">设备和选购</h2>
     <ul class="directory">
-      <li><a href="basics.html">机械臂基础</a></li>
-      <li><a href="robots.html">支持机型</a></li>
+      <li><a href="basics.html" data-terms="示教器 控制柜 硬件 原厂软件 TCP 机械臂基础 pendant controller">机械臂基础</a></li>
+      <li><a href="robots.html" data-terms="机型 兼容 越疆 CR5 CR10 CR10A CR10V Nova5 V3 V4 Dobot compatibility model">支持机型</a></li>
       <li><a href="devices.html">相机与跟焦</a></li>
-      <li><a href="guide.html">选购指南</a></li>
-      <li><a href="guide.html#price">硬件预算</a></li>
-      <li><a href="guide.html#adapter">转接板图纸</a></li>
+      <li><a href="guide.html" data-terms="购买 验机 二手 价格 选购 避坑 硬件套餐 inspection buying used">选购指南</a></li>
+      <li><a href="guide.html#price" data-terms="价格 成本 花费 预算 二手 price costs cost hardware">硬件预算</a></li>
+      <li><a href="guide.html#adapter" data-terms="法兰 转接板 图纸 下载 快装 MakerWorld 3162541 adapter plate">转接板图纸</a></li>
+      <li><a href="guide.html#inspect" data-terms="二手 验机 维修 报警 关节行程 inspection">二手验机清单</a></li>
+      <li><a href="devices.html#motor" data-terms="Air4 蓝牙 有线 马达 跟焦 标定 接管 Bluetooth motor">Air4 跟焦马达</a></li>
+      <li><a href="devices.html#sony" data-terms="相机 索尼 Sony 监看 录像 镜头 对焦 USB WiFi remote">Sony 相机控制</a></li>
+      <li><a href="basics.html#antishake">平滑与防抖</a></li>
+      <li><a href="guide.html#safety">现场安全</a></li>
+      <li><a href="robots.html#specs" data-terms="参数 臂展 负载 重复定位精度 角度 关节 payload reach">机型参数</a></li>
     </ul>
   </div>
 </section>
 
 <section id="docs">
   <div class="wrap">
-    <h2 class="h2">软件教程</h2>
+    <h2 class="h2">使用指南</h2>
     <ul class="directory">
-      <li><a href="docs/workspace.html">虚拟机械臂入门</a></li>
-      <li><a href="docs/project.html">项目与场景</a></li>
-      <li><a href="docs/gallery.html">存点与复用</a></li>
-      <li><a href="docs/timeline.html">时间线</a></li>
-      <li><a href="docs/edit.html">记录和修改机位</a></li>
-      <li><a href="docs/path.html">七种运动路径</a></li>
-      <li><a href="docs/speed.html">速度曲线与自动时间</a></li>
-      <li><a href="docs/target.html">目标与镜头朝向</a></li>
-      <li><a href="docs/node.html">节点编排</a></li>
-      <li><a href="docs/manual.html">自由运动</a></li>
-      <li><a href="docs/load.html">负载与相机安装</a></li>
-      <li><a href="docs/focus.html">跟焦与虚拟拉焦</a></li>
-      <li><a href="docs/output.html">自定义控制轨</a></li>
-      <li><a href="docs/monitor.html">监看与虚拟布景</a></li>
-      <li><a href="docs/audio.html">音频与节拍</a></li>
-      <li><a href="docs/send.html">实机执行</a></li>
-      <li><a href="docs/shortcuts.html">快捷键与末端按键</a></li>
-      <li><a href="docs/settings.html">偏好设置</a></li>
-      <li><a href="docs/trouble.html">连接和运行故障</a></li>
-      <li><a href="docs/glossary.html">软件术语</a></li>
+      <li><a href="docs/workspace.html" data-terms="教程 指南 入门 虚拟实机 模拟 新手 预演 第一条镜头 Nova5 keyframe tutorial start virtual practice">虚拟机械臂入门</a></li>
+      <li><a href="docs/project.html" data-terms="文件 打开 保存 备份 另存为 工程 cinearm open save backup file">项目与场景</a></li>
+      <li><a href="docs/gallery.html" data-terms="机位 母版 实例 快照 position camera snapshot">存点与复用</a></li>
+      <li><a href="docs/timeline.html" data-terms="轨道 播放头 关键帧 吸附 入点 出点 keyframes markers tracks playhead">时间线</a></li>
+      <li><a href="docs/edit.html" data-terms="关键帧 插点 机位 编辑 路径 keyframe insert move">记录和修改机位</a></li>
+      <li><a href="docs/path.html" data-terms="平滑 直线 关节 圆弧 贝塞尔 Bézier Bezier 弧线 绕拍 smooth curve linear orbit">七种运动路径</a></li>
+      <li><a href="docs/speed.html" data-terms="速度 加减速 缓入缓出 时间分配 通过速度 调速 smoothing timing">速度曲线与自动时间</a></li>
+      <li><a href="docs/target.html" data-terms="目标 环绕 转向 朝向水平 锁定 构图 orbit framing lock">目标与镜头朝向</a></li>
+      <li><a href="docs/node.html" data-terms="节点 连线 转换 画布 node canvas">节点编排</a></li>
+      <li><a href="docs/manual.html" data-terms="手柄 摇杆 自由运动 平移 旋转 点动 jog joystick gamepad">自由运动</a></li>
+      <li><a href="docs/load.html" data-terms="机身 光心 负载 重心 镜头 安装 camera setup mass lens">负载与相机安装</a></li>
+      <li><a href="docs/focus.html" data-terms="对焦 目标跟焦 虚拟焦点 拉焦 焦点 focus pull target">跟焦与虚拟拉焦</a></li>
+      <li><a href="docs/output.html" data-terms="Air4 设备 绑定 马达 输出轨道 变焦 iris motor zoom">自定义控制轨</a></li>
+      <li><a href="docs/monitor.html" data-terms="监看 摄像机 画面 采集卡 布景 GLB 对焦 峰值 安全区 预览 camera preview video model">监看与虚拟布景</a></li>
+      <li><a href="docs/audio.html" data-terms="音乐 声音 波形 标记 静音 节奏 WAV MP3 audio beat markers">音频与节拍</a></li>
+      <li><a href="docs/send.html" data-terms="轨迹 上传 发送 预览 播放 ServoJ V3 V4 实机 起点 playback send upload">实机执行</a></li>
+      <li><a href="docs/shortcuts.html" data-terms="快捷键 按键 末端 手柄 映射 键盘 自定义 controls gamepad keys mapping">快捷键与末端按键</a></li>
+      <li><a href="docs/settings.html" data-terms="偏好 设置 显示 布局 工作区 恢复默认 preferences reset layout">偏好设置</a></li>
+      <li><a href="docs/trouble.html" data-terms="排错 故障 连接 运动 报警 清警 恢复 停止 V3 运行提示 网络 IP 报错 error alarm stop connection">连接和运行故障</a></li>
+      <li><a href="docs/glossary.html" data-terms="名词 术语 姿态 区间 关键帧 concepts terms">软件术语</a></li>
     </ul>
   </div>
 </section>
@@ -120,12 +136,14 @@
   <div class="wrap">
     <h2 class="h2">项目与反馈</h2>
     <ul class="directory">
-      <li><a href="docs/trouble.html#feedback">反馈问题</a></li>
+      <li><a href="docs/trouble.html#feedback" data-terms="反馈 问题 诊断 日志 bug 录屏 GitHub Issues 联系 support logs">反馈问题</a></li>
       <li><a href="https://github.com/Kikuku10/CineArm-Releases/releases">版本记录</a></li>
-      <li><a href="thanks.html">鸣谢</a></li>
+      <li><a href="thanks.html" data-terms="赞助 捐赠 支持名单 鸣谢 support donations">鸣谢</a></li>
       <li><a href="disclaimer.html">免责声明</a></li>
       <li><a href="https://github.com/Kikuku10/CineArm-Site">网站源码</a></li>
       <li><a href="share-poster.html">选购清单（长图）</a></li>
+      <li><a href="guide.html#story">CineArm 的由来</a></li>
+      <li><a href="faq.html#free">免费版的限制</a></li>
     </ul>
   </div>
 </section>
@@ -136,9 +154,11 @@
     <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
     <nav>
       <a href="index.html">首页</a>
-      <a href="features.html">软件教程</a>
+      <a href="features.html">使用指南</a>
+      <a href="download.html">下载</a>
       <a href="shortcuts.html">快捷键表</a>
       <a href="docs/trouble.html">连接和运行故障</a>
+      <a href="docs/trouble.html#feedback">反馈问题</a>
       <a href="thanks.html">鸣谢</a>
       <a href="disclaimer.html">免责声明</a>
       <a href="sitemap.html">全站目录</a>
@@ -148,6 +168,6 @@
 </footer>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="assets/layout.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
 </body>
 </html>

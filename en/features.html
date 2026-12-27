@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tutorials · CineArm</title>
+<title>User guide · CineArm</title>
 <meta name="description" content="Start with a virtual arm, then learn to edit moves, pull focus, connect devices and run a shot.">
-<meta property="og:title" content="Tutorials · CineArm">
+<meta property="og:title" content="User guide · CineArm">
 <meta property="og:description" content="Start with a virtual arm, then learn to edit moves, pull focus, connect devices and run a shot.">
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="../app-icon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/features.html">
 <link rel="alternate" hreflang="en" href="https://cinearm.top/en/features.html">
-<link rel="stylesheet" href="../assets/site.css?v=57">
+<link rel="stylesheet" href="../assets/site.css?v=58">
 </head>
 <body class="page-features">
 
@@ -22,7 +22,7 @@
       CineArm
     </a>
     <nav class="primary" aria-label="Main">
-      <a class="hide-sm" href="features.html" aria-current="page">Tutorials</a>
+      <a class="hide-sm" href="features.html" aria-current="page">User guide</a>
       <a class="hide-sm" href="robots.html">Arms</a>
       <a class="hide-sm" href="devices.html">Cameras &amp; focus</a>
       <a class="hide-sm" href="basics.html">Hardware basics</a>
@@ -31,23 +31,26 @@
       <a class="hide-sm" href="faq.html">FAQ</a>
     </nav>
     <nav class="utilities" aria-label="Language and downloads">
-      <a class="cta" href="sitemap.html">Site map</a>
+      <a class="cta" href="sitemap.html" aria-label="Search and directory"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search</span></a>
       <a class="lang" href="../features.html" hreflang="zh-CN">中文</a>
-      <a class="download-link" href="index.html#download">Download</a>
+      <a class="download-link" href="download.html">Download</a>
     </nav>
     <details class="nav-drop">
       <summary aria-label="Menu" title="Menu"><span class="bars"><i></i><i></i><i></i></span></summary>
       <div class="nav-drop__panel">
-        <a href="features.html" aria-current="page">Tutorials</a>
+        <a href="docs/workspace.html">First shot</a>
+        <a href="features.html" aria-current="page">User guide</a>
+        <a href="shortcuts.html">Keyboard shortcuts</a>
+        <a href="faq.html">FAQ</a>
+        <a href="docs/trouble.html#feedback">Report a problem</a>
         <a href="robots.html">Arms</a>
         <a href="devices.html">Cameras &amp; focus</a>
         <a href="basics.html">Hardware basics</a>
         <a href="guide.html">Buying guide</a>
+        <a href="download.html#dobot">Dobot software</a>
         <a href="plans.html">Pricing</a>
-        <a href="faq.html">FAQ</a>
-        <a href="shortcuts.html">Keyboard shortcuts</a>
-        <a href="sitemap.html">Site map</a>
         <a href="thanks.html">Thanks</a>
+        <a href="sitemap.html">Search and directory</a>
       </div>
     </details>
   </div>
@@ -56,7 +59,15 @@
 <main>
 <div class="page-hero">
   <div class="wrap">
-    <h1>Tutorials</h1>
+    <div class="section-head">
+      <h1>User guide</h1>
+      <a href="docs/workspace.html">First shot<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div>
+    <div class="finder" hidden>
+      <label class="query"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" type="search" aria-label="Find a tutorial" placeholder="Search tutorials, e.g. keyframes, focus, timing" autocomplete="off"></label>
+      <p class="results" role="status" aria-live="polite"></p>
+    </div>
+    <nav class="related"><a href="download.html">Download and install</a><a href="shortcuts.html">Keyboard shortcuts</a><a href="docs/trouble.html">Troubleshooting</a><a href="guide.html">Buying guide</a></nav>
     <nav class="toc"><a href="#workspace">Poses and timeline</a><a href="#path">Motion and speed</a><a href="#load">Camera and audio</a><a href="#send">Running and settings</a></nav>
   </div>
 </div>
@@ -64,26 +75,26 @@
   <div class="wrap split">
     <div class="chapter-preview">
       <h2 class="h2">Poses and timeline</h2>
-      <a href="docs/workspace.html"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/workspace-en.webp" alt="Your first virtual shot"></a>
+      <a href="../assets/img/editor/workspace-en.webp"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/workspace-en.webp" alt="Your first virtual shot"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></a>
     </div>
     <div class="topic-list">
-      <a href="docs/workspace.html">
+      <a href="docs/workspace.html" data-terms="教程 指南 入门 虚拟实机 模拟 新手 预演 第一条镜头 Nova5 keyframe tutorial start virtual practice">
         <span class="number">01</span>
         <div><b>Your first virtual shot</b><span>Record a move between two poses without hardware.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/project.html">
+      <a href="docs/project.html" data-terms="文件 打开 保存 备份 另存为 工程 cinearm open save backup file">
         <span class="number">02</span>
         <div><b>Projects and scenes</b><span>Compare several takes in one project.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/gallery.html">
+      <a href="docs/gallery.html" data-terms="机位 母版 实例 快照 position camera snapshot">
         <span class="number">03</span>
         <div><b>Saved poses</b><span>Use a saved pose in several shots.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/timeline.html">
+      <a href="docs/timeline.html" data-terms="轨道 播放头 关键帧 吸附 入点 出点 keyframes markers tracks playhead">
         <span class="number">04</span>
         <div><b>Timeline</b><span>Set the timing of the move, aim and focus independently.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/edit.html">
+      <a href="docs/edit.html" data-terms="关键帧 插点 机位 编辑 路径 keyframe insert move">
         <span class="number">05</span>
         <div><b>Recording and editing poses</b><span>Record a pose, insert a key or shift a group of poses.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
@@ -94,26 +105,26 @@
   <div class="wrap split">
     <div class="chapter-preview">
       <h2 class="h2">Motion and speed</h2>
-      <a href="docs/node.html"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/node-en.webp" alt="Node editor"></a>
+      <a href="../assets/img/editor/node-en.webp"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/node-en.webp" alt="Node editor"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></a>
     </div>
     <div class="topic-list">
-      <a href="docs/path.html">
+      <a href="docs/path.html" data-terms="平滑 直线 关节 圆弧 贝塞尔 Bézier Bezier 弧线 绕拍 smooth curve linear orbit">
         <span class="number">06</span>
         <div><b>Seven motion paths</b><span>Choose a straight move, an orbit or a curve through specific poses.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/speed.html">
+      <a href="docs/speed.html" data-terms="速度 加减速 缓入缓出 时间分配 通过速度 调速 smoothing timing">
         <span class="number">07</span>
         <div><b>Speed curves and timing</b><span>Adjust speed, add stops or let CineArm time the intermediate poses.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/target.html">
+      <a href="docs/target.html" data-terms="目标 环绕 转向 朝向水平 锁定 构图 orbit framing lock">
         <span class="number">08</span>
         <div><b>Targets and aim</b><span>Hold aim through an orbit or switch between targets.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/node.html">
+      <a href="docs/node.html" data-terms="节点 连线 转换 画布 node canvas">
         <span class="number">09</span>
         <div><b>Node editor</b><span>Connect poses in shooting order.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/manual.html">
+      <a href="docs/manual.html" data-terms="手柄 摇杆 自由运动 平移 旋转 点动 jog joystick gamepad">
         <span class="number">10</span>
         <div><b>Free Motion</b><span>Position the camera with sticks, keys, a gamepad or numeric input.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
@@ -124,26 +135,26 @@
   <div class="wrap split">
     <div class="chapter-preview">
       <h2 class="h2">Camera and audio</h2>
-      <a href="docs/focus.html"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/focus-en.webp" alt="Focus pulls"></a>
+      <a href="../assets/img/editor/focus-en.webp"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/focus-en.webp" alt="Focus pulls"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></a>
     </div>
     <div class="topic-list">
-      <a href="docs/load.html">
+      <a href="docs/load.html" data-terms="机身 光心 负载 重心 镜头 安装 camera setup mass lens">
         <span class="number">11</span>
         <div><b>Payload and mounting</b><span>Save the mass, centre of gravity and optical centre for a rig.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/focus.html">
+      <a href="docs/focus.html" data-terms="对焦 目标跟焦 虚拟焦点 拉焦 焦点 focus pull target">
         <span class="number">12</span>
         <div><b>Focus pulls</b><span>Rehearse with a virtual lens before using a motor or a compatible Sony lens.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/output.html">
+      <a href="docs/output.html" data-terms="Air4 设备 绑定 马达 输出轨道 变焦 iris motor zoom">
         <span class="number">13</span>
         <div><b>Custom control tracks</b><span>Time focus, zoom and other devices separately.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/monitor.html">
+      <a href="docs/monitor.html" data-terms="监看 摄像机 画面 采集卡 布景 GLB 对焦 峰值 安全区 预览 camera preview video model">
         <span class="number">14</span>
         <div><b>Monitoring and virtual sets</b><span>Import a GLB and adjust the lens and framing guides.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/audio.html">
+      <a href="docs/audio.html" data-terms="音乐 声音 波形 标记 静音 节奏 WAV MP3 audio beat markers">
         <span class="number">15</span>
         <div><b>Audio and beats</b><span>Mark beats on the waveform and snap keys to them.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
@@ -154,26 +165,26 @@
   <div class="wrap split">
     <div class="chapter-preview">
       <h2 class="h2">Running and settings</h2>
-      <a href="docs/shortcuts.html"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/shortcuts-en.webp" alt="Shortcuts and tool buttons"></a>
+      <a href="../assets/img/editor/shortcuts-en.webp"><img loading="lazy" width="2160" height="1350" src="../assets/img/editor/shortcuts-en.webp" alt="Shortcuts and tool buttons"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></a>
     </div>
     <div class="topic-list">
-      <a href="docs/send.html">
+      <a href="docs/send.html" data-terms="轨迹 上传 发送 预览 播放 ServoJ V3 V4 实机 起点 playback send upload">
         <span class="number">16</span>
         <div><b>Running a shot</b><span>Check the playback range, starting pose and delivery mode.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/shortcuts.html">
+      <a href="docs/shortcuts.html" data-terms="快捷键 按键 末端 手柄 映射 键盘 自定义 controls gamepad keys mapping">
         <span class="number">17</span>
         <div><b>Shortcuts and tool buttons</b><span>Change keyboard, gamepad and arm button assignments.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/settings.html">
+      <a href="docs/settings.html" data-terms="偏好 设置 显示 布局 工作区 恢复默认 preferences reset layout">
         <span class="number">18</span>
         <div><b>Preferences</b><span>Set defaults for new keys, segment speeds and the workspace.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/trouble.html">
+      <a href="docs/trouble.html" data-terms="排错 故障 连接 运动 报警 清警 恢复 停止 V3 运行提示 网络 IP 报错 error alarm stop connection">
         <span class="number">19</span>
         <div><b>Troubleshooting</b><span>Check connection failures, blocked runs, alarms and unconfirmed stops.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
-      <a href="docs/glossary.html">
+      <a href="docs/glossary.html" data-terms="名词 术语 姿态 区间 关键帧 concepts terms">
         <span class="number">20</span>
         <div><b>Editor glossary</b><span>Look up poses, segments, the playhead and device control.</span></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
       </a>
@@ -187,9 +198,11 @@
     <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
     <nav>
       <a href="index.html">Home</a>
-      <a href="features.html">Tutorials</a>
+      <a href="features.html">User guide</a>
+      <a href="download.html">Downloads</a>
       <a href="shortcuts.html">Keyboard shortcuts</a>
       <a href="docs/trouble.html">Troubleshooting</a>
+      <a href="docs/trouble.html#feedback">Report a problem</a>
       <a href="thanks.html">Thanks</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="sitemap.html">Site map</a>
@@ -199,6 +212,6 @@
 </footer>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="../assets/layout.js?v=2"></script>
+<script src="../assets/layout.js?v=3"></script>
 </body>
 </html>

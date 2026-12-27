@@ -1,3 +1,14 @@
+// Keep links shared before the standalone downloads page was added.
+function followOldLink() {
+  const target = new Map([
+    ['#download', 'download.html'], ['#dobot', 'download.html#dobot'],
+    ['#plans', 'plans.html'], ['#quick-faq', 'faq.html']
+  ]).get(location.hash);
+  if (target) location.replace(target);
+}
+followOldLink();
+window.addEventListener('hashchange', followOldLink);
+
 // The preview links and release links also work without JavaScript.
 const screenLink = document.querySelector('.screen');
 const preview = screenLink.querySelector('img');

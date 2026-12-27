@@ -15,7 +15,7 @@
 <link rel="icon" href="../app-icon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="zh-CN" href="https://cinearm.top/basics.html">
 <link rel="alternate" hreflang="en" href="https://cinearm.top/en/basics.html">
-<link rel="stylesheet" href="../assets/site.css?v=57">
+<link rel="stylesheet" href="../assets/site.css?v=58">
 </head>
 <body class="page-basics">
 
@@ -26,7 +26,7 @@
       CineArm
     </a>
     <nav class="primary" aria-label="Main">
-      <a class="hide-sm" href="features.html">Tutorials</a>
+      <a class="hide-sm" href="features.html">User guide</a>
       <a class="hide-sm" href="robots.html">Arms</a>
       <a class="hide-sm" href="devices.html">Cameras &amp; focus</a>
       <a class="hide-sm" href="basics.html" aria-current="page">Hardware basics</a>
@@ -35,23 +35,26 @@
       <a class="hide-sm" href="faq.html">FAQ</a>
     </nav>
     <nav class="utilities" aria-label="Language and downloads">
-      <a class="cta" href="sitemap.html">Site map</a>
+      <a class="cta" href="sitemap.html" aria-label="Search and directory"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><span>Search</span></a>
       <a class="lang" href="../basics.html" hreflang="zh-CN">中文</a>
-      <a class="download-link" href="index.html#download">Download</a>
+      <a class="download-link" href="download.html">Download</a>
     </nav>
     <details class="nav-drop">
       <summary aria-label="Menu" title="Menu"><span class="bars"><i></i><i></i><i></i></span></summary>
       <div class="nav-drop__panel">
-        <a href="features.html">Tutorials</a>
+        <a href="docs/workspace.html">First shot</a>
+        <a href="features.html">User guide</a>
+        <a href="shortcuts.html">Keyboard shortcuts</a>
+        <a href="faq.html">FAQ</a>
+        <a href="docs/trouble.html#feedback">Report a problem</a>
         <a href="robots.html">Arms</a>
         <a href="devices.html">Cameras &amp; focus</a>
         <a href="basics.html" aria-current="page">Hardware basics</a>
         <a href="guide.html">Buying guide</a>
+        <a href="download.html#dobot">Dobot software</a>
         <a href="plans.html">Pricing</a>
-        <a href="faq.html">FAQ</a>
-        <a href="shortcuts.html">Keyboard shortcuts</a>
-        <a href="sitemap.html">Site map</a>
         <a href="thanks.html">Thanks</a>
+        <a href="sitemap.html">Search and directory</a>
       </div>
     </details>
   </div>
@@ -62,10 +65,13 @@
   <div class="wrap">
     <h1>Hardware basics</h1>
     <p class="lede">The computer or iPad sends a path to the controller. The controller drives the arm carrying the camera.</p>
-    <details class="section-list" open><summary>On this page</summary><nav class="toc"><a href="#parts">Parts</a><a href="#cabinet">Controllers</a><a href="#pendant">Pendants</a><a href="#host">CineArm</a><a href="#connect">Connection</a><a href="#antishake">Stabilization</a><a href="#words">Glossary</a></nav></details>
+    <nav class="related"><a href="guide.html">Buying guide</a><a href="robots.html">Supported arms</a></nav>
   </div>
 </div>
 
+<div class="reading wrap">
+  <aside class="chapter-nav"><details class="section-list" open><summary>On this page</summary><nav class="toc"><a href="#parts">Parts</a><a href="#cabinet">Controllers</a><a href="#pendant">Pendants</a><a href="#host">CineArm</a><a href="#connect">Connection</a><a href="#antishake">Stabilization</a><a href="#words">Glossary</a></nav></details></aside>
+  <div class="chapters">
 <section id="parts">
   <div class="wrap">
     <h2 class="h2">Parts of a camera rig</h2>
@@ -101,7 +107,7 @@
   <div class="wrap">
     <h2 class="h2">Pendant and manufacturer software</h2>
     <p>Use the pendant to move the arm, record poses and check status. DobotStudio Pro shows configuration, alarms and logs on a computer. Available controls depend on the controller and firmware.</p>
-    <nav class="related"><a href="index.html#dobot">Dobot V3 / V4 downloads →</a></nav>
+    <nav class="related"><a href="download.html#dobot">Dobot V3 / V4 downloads →</a></nav>
   </div>
 </section>
 
@@ -148,6 +154,8 @@
     <nav class="related"><a href="https://wiki.dobotoa.cn/">Dobot documentation</a><a href="docs/glossary.html">Editor glossary</a></nav>
   </div>
 </section>
+  </div>
+</div>
 </main>
 
 <footer>
@@ -155,9 +163,11 @@
     <span>© <span id="y">2026</span> CineArm · cinearm.top</span>
     <nav>
       <a href="index.html">Home</a>
-      <a href="features.html">Tutorials</a>
+      <a href="features.html">User guide</a>
+      <a href="download.html">Downloads</a>
       <a href="shortcuts.html">Keyboard shortcuts</a>
       <a href="docs/trouble.html">Troubleshooting</a>
+      <a href="docs/trouble.html#feedback">Report a problem</a>
       <a href="thanks.html">Thanks</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="sitemap.html">Site map</a>
@@ -167,6 +177,6 @@
 </footer>
 
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="../assets/layout.js?v=2"></script>
+<script src="../assets/layout.js?v=3"></script>
 </body>
 </html>

@@ -25,7 +25,8 @@
 | 路径 | 内容 |
 | --- | --- |
 | `index.html` | 首页含工作台预览、宣传片、运镜示例、机型、授权与下载 |
-| `features.html` | 软件教程（20 篇） |
+| `download.html` | CineArm 安装包、系统要求、越疆 V3 / V4 软件入口 |
+| `features.html` | 使用指南，含 20 篇教程和关键词搜索 |
 | `docs/*.html` | 功能详解：工作台、时间线、路径、速度、跟焦、输出轨道… |
 | `robots.html` | 支持机型与系列参数对照 |
 | `devices.html` | 支持的设备：跟焦马达、索尼相机控制 |
@@ -53,7 +54,7 @@ python3 -m http.server 8000
 .
 ├── assets/
 │   ├── site.css          # 全站样式（单文件）
-│   ├── layout.js         # 站点菜单、文档目录及长文目录的响应式切换
+│   ├── layout.js         # 导航、目录、关键词搜索与截图预览
 │   ├── home.js           # 截图切换与视频播放
 │   ├── demo/             # 首页宣传片（默认静音循环）与运镜短片
 │   └── img/              # editor/ 下为中英文功能截图，另含分享图和海报
@@ -67,7 +68,7 @@ python3 -m http.server 8000
 ## 维护约定
 
 - **改样式**：`assets/site.css`，然后把全站 `site.css?v=N` 统一加一，避免浏览器用旧缓存。
-- 首页只放一个 GitHub Releases 下载按钮。系统要求在下载区说明，软件价格和限制在 `plans.html`。
+- 下载统一指向 `download.html`，越疆软件用 `download.html#dobot`。保留首页旧书签跳转及 `docs/` 目录入口。更新教程时同步检查目录的搜索词。
 - **功能详解页**与中英文目录同步生成。旧版 `build_v2.py` 仍含 v0.1.49 文案，不可直接覆盖现有页面。
 - 主导航共 7 个栏目。全站目录收录每个页面，软件教程的标题与侧栏、前后页链接及目录保持一致。修改时同步中英文。
 - **新增页面**：记得同时补 `en/` 镜像与 `hreflang`。
@@ -93,7 +94,8 @@ A personal site about shooting with a collaborative robot arm — not a company 
 | Page | What it covers |
 | --- | --- |
 | `index.html` | Workspace previews, film, shots, supported arms and downloads |
-| `features.html` | Feature overview linking to 20 detailed pages |
+| `download.html` | CineArm releases, installation and Dobot controller software |
+| `features.html` | Searchable user guide with 20 tutorials |
 | `docs/*.html` | Deep dives: workspace, timeline, paths, speed, focus, output tracks… |
 | `robots.html` | Supported Dobot models and series comparison |
 | `devices.html` | Supported focus motors and Sony camera control |
